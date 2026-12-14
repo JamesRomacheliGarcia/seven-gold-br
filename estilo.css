@@ -1,3 +1,13 @@
+/* ── Fontes do próprio site (só o alfabeto latino, que cobre o português) ── */
+@font-face {
+  font-family: "Gloock"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url(assets/fontes/gloock-latin.woff2) format("woff2");
+}
+@font-face {
+  font-family: "Public Sans"; font-style: normal; font-weight: 400 500; font-display: swap;
+  src: url(assets/fontes/public-sans-latin.woff2) format("woff2");
+}
+
 /* ── Tokens: ajuste pela direção (direcao-de-arte.md). Toda cor e toda fonte passam por aqui. ── */
 :root {
   /* Preto como base, branco como respiro, dourado só como detalhe (identidade Seven Gold) */
@@ -163,6 +173,9 @@ html:not(.js) .momento ~ .momento { display: none; }
 .js .momento.ativo { opacity: 1; transform: none; pointer-events: auto; }
 
 /* ── Seções (base) ─────────────────────────────────────────────────────── */
+/* Seções fora da tela só são montadas quando chegam perto dela: abertura mais leve no celular.
+   O "auto" faz o navegador lembrar a altura real depois da primeira vez. */
+main > section:not(.cine), main > figure, .rodape { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 .secao { padding-block: var(--secao-y); position: relative; }
 .secao + .secao { border-top: 1px solid var(--linha); }
 .secao h2 { max-width: 18ch; }

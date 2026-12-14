@@ -8,24 +8,31 @@
   <meta name="description" content="Kits de escova progressiva, máscaras e fluido reparador da Seven Gold, de Marília-SP, para salões e para usar em casa. Frete grátis para todo o Brasil.">
   <meta property="og:title" content="Seven Gold BR">
   <meta property="og:description" content="Cabelo de salão, todos os dias. Cosméticos capilares de Marília-SP, com frete grátis para todo o Brasil.">
-  <meta property="og:image" content="assets/frames/poster.jpg">
+  <meta property="og:image" content="https://www.sevengoldbr.com/assets/frames/poster.jpg">
   <meta name="theme-color" content="#0B0B0B">
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Public+Sans:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/frames/poster.jpg">
+  <!-- Fontes servidas pelo próprio site (sem ir ao Google) e imagem de abertura certa para cada tela -->
+  <link rel="preload" as="font" type="font/woff2" href="assets/fontes/gloock-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fontes/public-sans-latin.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/frames/poster-celular.webp" media="(max-width: 760px)" fetchpriority="high">
+  <link rel="preload" as="image" imagesrcset="assets/frames/poster-1280.webp 1280w, assets/frames/poster-1920.webp 1920w" imagesizes="100vw" media="(min-width: 761px)" fetchpriority="high">
   <link rel="stylesheet" href="estilo.css">
-  <!-- Meta Pixel -->
+  <!-- Meta Pixel: os eventos entram na fila na hora; o script do Facebook só baixa na primeira
+       interação (rolar, tocar, mexer o mouse, teclar) ou 10 s depois da página carregada,
+       para não pesar na abertura. Nenhum evento se perde: a fila é enviada quando ele chega. -->
   <script>
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+  var ev=['scroll','wheel','touchstart','pointerdown','mousemove','keydown'],go=function(){if(t)return;
+  t=b.createElement(e);t.async=!0;t.src=v;b.head.appendChild(t);
+  ev.forEach(function(x){f.removeEventListener(x,go,{passive:!0})})};
+  ev.forEach(function(x){f.addEventListener(x,go,{passive:!0})});
+  f.addEventListener('load',function(){setTimeout(go,1e4)})}(window,
   document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', '128569519451542');
   fbq('track', 'PageView');
@@ -50,16 +57,19 @@
 
 <main>
 
-  <section id="inicio" class="cine" style="--altura: 440svh" aria-label="Abertura">
+  <section id="inicio" class="cine" style="--altura: 440svh" aria-label="Abertura" data-lado="esquerda">
     <div class="cine-palco">
-      <img class="cine-poster" src="assets/frames/poster.jpg" alt="" fetchpriority="high">
+      <picture>
+        <source media="(max-width: 760px)" srcset="assets/frames/poster-celular.webp" width="608" height="810">
+        <img class="cine-poster" src="assets/frames/poster-1920.webp" srcset="assets/frames/poster-1280.webp 1280w, assets/frames/poster-1920.webp 1920w" sizes="100vw" width="1920" height="1080" alt="" fetchpriority="high" decoding="async">
+      </picture>
       <canvas class="cine-canvas" aria-hidden="true"></canvas>
       <div class="cine-sombra cine-sombra--topo"></div>
       <div class="cine-sombra cine-sombra--esquerda"></div>
       <div class="cine-sombra cine-sombra--direita"></div>
       <div class="cine-sombra cine-sombra--base"></div>
 
-      <div class="momento momento--primeiro" data-de="0" data-ate="0.3" data-lado="esquerda">
+      <div class="momento momento--primeiro ativo" data-de="0" data-ate="0.3" data-lado="esquerda">
         <h1>Cabelo de salão, todos os dias</h1>
         <p class="apoio">Cosméticos capilares de Marília-SP para salões e para casa, com frete grátis para todo o Brasil.</p>
         <div class="acoes">
@@ -131,7 +141,7 @@
   </section>
 
   <figure class="foto-cheia" data-secao="foto">
-    <img src="assets/img/foto-fio.webp" alt="Pente de dentes largos deslizando por cabelo liso e escuro num salão à noite, com luz dourada ao fundo" loading="lazy">
+    <img src="assets/img/foto-fio.webp" srcset="assets/img/foto-fio-1200.webp 1200w, assets/img/foto-fio.webp 2400w" sizes="100vw" width="2400" height="1018" decoding="async" alt="Pente de dentes largos deslizando por cabelo liso e escuro num salão à noite, com luz dourada ao fundo" loading="lazy">
   </figure>
 
   <section class="secao" data-secao="frase" aria-label="No salão e em casa">
@@ -156,7 +166,7 @@
   <section id="saloes" class="secao dupla" data-secao="dupla">
     <div class="contem dupla-grade">
       <figure class="dupla-foto" data-revelar>
-        <img src="assets/img/foto-salao.webp" alt="Bancada de salão à noite com cadeira de couro preto, espelho de moldura dourada, luminária acesa, pente, escova e secador" loading="lazy">
+        <img src="assets/img/foto-salao.webp" srcset="assets/img/foto-salao-900.webp 900w, assets/img/foto-salao.webp 1856w" sizes="(max-width: 900px) 100vw, 55vw" width="1856" height="2304" decoding="async" alt="Bancada de salão à noite com cadeira de couro preto, espelho de moldura dourada, luminária acesa, pente, escova e secador" loading="lazy">
       </figure>
       <div data-revelar>
         <h2>Seven Gold na bancada do seu salão</h2>

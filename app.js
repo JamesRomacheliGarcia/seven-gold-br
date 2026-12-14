@@ -146,6 +146,17 @@
     });
   }
 
+  /* ── Meta Pixel: clique no WhatsApp = Contact (com o produto, quando houver) ── */
+  document.querySelectorAll("[data-whats]").forEach((a) => {
+    a.addEventListener("click", () => {
+      if (typeof window.fbq !== "function") return;
+      const produto = a.closest(".produto");
+      const nome = produto ? produto.querySelector("h3").textContent.trim()
+        : a.closest("#saloes") ? "Revenda para salões" : "WhatsApp geral";
+      window.fbq("track", "Contact", { content_name: nome });
+    });
+  });
+
   /* ── Formulário → e-mail ──────────────────────────────────────────────── */
   if (formEl && S.contato) {
     const status = formEl.querySelector(".form-status");
@@ -188,6 +199,7 @@
         if (!r.ok || j.success === false || j.success === "false") throw new Error(j.message || r.status);
         formEl.reset();
         avisar(S.contato.sucesso || "Recebemos seu contato", "ok");
+        if (typeof window.fbq === "function") window.fbq("track", "Lead"); // Meta Pixel: formulário enviado
       } catch (e) {
         console.warn("Falha no envio do formulário:", e);
         avisar(S.contato.falha || "Não foi possível enviar agora", "falha");

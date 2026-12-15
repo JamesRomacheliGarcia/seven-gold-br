@@ -20,10 +20,27 @@ export class ErroAutomacao extends Error {
   }
 }
 
+/** Descreve o formato da chave sem revelar nada dela (só prefixo conhecido, tamanho e espaços). */
+export function diagnosticoChave(chave = process.env.ANTHROPIC_API_KEY || "") {
+  const limpa = chave.trim();
+  const tipo = limpa.startsWith("sk-ant-api03-") ? "chave de API (sk-ant-api03-), correto"
+    : limpa.startsWith("sk-ant-admin") ? "chave de ADMINISTRADOR (sk-ant-admin...), não serve"
+    : limpa.startsWith("sk-ant-oat") ? "token de login (sk-ant-oat...), não serve"
+    : limpa.startsWith("sk-ant-") ? "começa com sk-ant- mas não com sk-ant-api03-"
+    : limpa.startsWith("sk-or-") ? "chave do OpenRouter, não serve"
+    : limpa.startsWith("sk-") ? "chave de outro serviço (sk-...), não serve"
+    : "não começa com sk-ant-";
+  const extras = [];
+  if (chave !== limpa) extras.push("tem espaço ou quebra de linha nas pontas");
+  if (/\s/.test(limpa)) extras.push("tem espaço no meio");
+  if (/^["']|["']$/.test(limpa)) extras.push("tem aspas");
+  return `${tipo}; ${limpa.length} caracteres${extras.length ? "; " + extras.join("; ") : ""}`;
+}
+
 /** Traduz erros da API para uma mensagem útil no registro de falhas. */
 export function explicarErroApi(e, cliente) {
   const A = cliente?.Anthropic;
-  if (A && e instanceof A.AuthenticationError) return "Chave da API inválida ou revogada (401). Gere outra no Console da Anthropic e atualize o segredo ANTHROPIC_API_KEY.";
+  if (A && e instanceof A.AuthenticationError) return `Chave da API inválida ou revogada (401). Gere outra no Console da Anthropic e atualize o segredo ANTHROPIC_API_KEY. Formato da chave cadastrada: ${diagnosticoChave()}.`;
   if (A && e instanceof A.PermissionDeniedError) return "A chave não tem permissão para este modelo ou recurso (403).";
   if (A && e instanceof A.RateLimitError) return "Limite de uso da API atingido (429). A próxima execução tenta de novo.";
   if (A && e instanceof A.BadRequestError) return `Pedido recusado pela API (400): ${e.message}`;

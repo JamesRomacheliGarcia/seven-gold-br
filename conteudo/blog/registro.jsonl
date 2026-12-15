@@ -1,2 +1,3 @@
 {"data":"2026-12-15","resultado":"falha","etapa":"api","erro":"Chave da API inválida ou revogada (401). Gere outra no Console da Anthropic e atualize o segredo ANTHROPIC_API_KEY.","uso":{"entrada":0,"saida":0,"buscas":0,"leituras":0}}
 {"data":"2026-12-15","resultado":"falha","etapa":"api","erro":"Chave da API inválida ou revogada (401). Gere outra no Console da Anthropic e atualize o segredo ANTHROPIC_API_KEY.","uso":{"entrada":0,"saida":0,"buscas":0,"leituras":0}}
+{"data":"2026-12-15","resultado":"falha","etapa":"api","erro":"Chave da API inválida ou revogada (401). Gere outra no Console da Anthropic e atualize o segredo ANTHROPIC_API_KEY.","uso":{"entrada":0,"saida":0,"buscas":0,"leituras":0}}

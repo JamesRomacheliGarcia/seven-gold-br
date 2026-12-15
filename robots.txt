@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /conteudo/
+Disallow: /automacao/
+
+Sitemap: https://www.sevengoldbr.com/sitemap.xml

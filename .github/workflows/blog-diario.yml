@@ -1,0 +1,146 @@
+# Publica 1 artigo por dia no blog (https://www.sevengoldbr.com/blog/).
+# PAUSAR: Settings > Secrets and variables > Actions > Variables > BLOG_PAUSADO = sim  (apague ou troque para "nao" para voltar)
+# CHAVE: Settings > Secrets and variables > Actions > Secrets > ANTHROPIC_API_KEY  (nunca no código)
+# FALHAS: abre/comenta uma issue com o rótulo "blog-automacao" e guarda o log da execução (aba Actions > execução > Artifacts).
+name: Blog diário
+
+on:
+  schedule:
+    - cron: "0 10 * * *" # 07:00 em Brasília
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "publicar = gera e publica de verdade | simular = testa o fluxo inteiro sem API e sem publicar"
+        type: choice
+        options: [publicar, simular]
+        default: simular
+
+concurrency:
+  group: blog-diario
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  issues: write
+
+jobs:
+  artigo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      MODO: ${{ github.event_name == 'schedule' && 'publicar' || inputs.modo }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: automacao/package-lock.json
+
+      - name: Instalar dependências
+        working-directory: automacao
+        run: npm ci --no-audit --no-fund
+
+      - name: Testes
+        working-directory: automacao
+        run: node --test testes/
+
+      - name: Gerar artigo
+        id: gerar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          BLOG_PAUSADO: ${{ vars.BLOG_PAUSADO }}
+        run: |
+          if [ "$MODO" = "simular" ]; then
+            node automacao/novo-artigo.mjs --simular --forcar
+          else
+            node automacao/novo-artigo.mjs
+          fi
+
+      - name: Mostrar o que mudou (simulação, nada é publicado)
+        if: env.MODO == 'simular'
+        run: git status --short && git diff --stat
+
+      - name: Publicar (commit e push)
+        if: env.MODO == 'publicar' && steps.gerar.outputs.resultado == 'publicado'
+        env:
+          TITULO: ${{ steps.gerar.outputs.titulo }}
+        run: |
+          git config user.name "Blog Seven Gold (automação)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blog conteudo sitemap.xml robots.txt index.html 404.html
+          git commit -m "blog: $TITULO"
+          git push
+
+      - name: Atualizar o site (GitHub Pages)
+        if: env.MODO == 'publicar' && steps.gerar.outputs.resultado == 'publicado'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLUG: ${{ steps.gerar.outputs.slug }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || echo "aviso: não consegui pedir o build; o push já costuma disparar"
+          url="https://www.sevengoldbr.com/blog/$SLUG/"
+          for i in $(seq 1 40); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$url")
+            if [ "$code" = "200" ]; then echo "no ar: $url"; exit 0; fi
+            sleep 15
+          done
+          echo "::error::O artigo foi enviado, mas $url não respondeu 200 em 10 minutos."
+          exit 1
+
+      - name: Guardar registro de falha
+        if: failure() && env.MODO == 'publicar'
+        run: |
+          git config user.name "Blog Seven Gold (automação)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add conteudo/blog/registro.jsonl conteudo/blog/pautas.json
+          git diff --cached --quiet || (git commit -m "blog: registra falha da automação" && git push) || true
+
+      - name: Log da execução
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: log-blog-${{ github.run_id }}
+          path: automacao/execucao.log
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Avisar falha (issue)
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ERRO: ${{ steps.gerar.outputs.erro }}
+        run: |
+          gh label create blog-automacao --color B60205 --description "Falhas da automação do blog" --force >/dev/null
+          run="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          {
+            echo "A automação do blog falhou em $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M') ($MODO)."
+            echo
+            echo "**Erro:** ${ERRO:-veja o log}"
+            echo
+            echo "Execução: $run"
+            echo
+            echo '<details><summary>Final do log</summary>'
+            echo
+            echo '```'
+            tail -n 40 automacao/execucao.log 2>/dev/null | sed 's/sk-ant-[A-Za-z0-9_-]*/sk-ant-***/g'
+            echo '```'
+            echo '</details>'
+          } > corpo.md
+          aberta=$(gh issue list --label blog-automacao --state open --json number -q '.[0].number')
+          if [ -n "$aberta" ]; then
+            gh issue comment "$aberta" --body-file corpo.md
+          else
+            gh issue create --title "Automação do blog falhou" --label blog-automacao --body-file corpo.md
+          fi
+
+      - name: Fechar aviso de falha (voltou a funcionar)
+        if: success() && env.MODO == 'publicar' && steps.gerar.outputs.resultado == 'publicado'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --label blog-automacao --state open --json number -q '.[].number'); do
+            gh issue close "$n" --comment "Resolvido: a automação publicou ${{ steps.gerar.outputs.slug }} com sucesso."
+          done

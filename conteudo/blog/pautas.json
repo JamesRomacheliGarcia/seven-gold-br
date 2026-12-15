@@ -1,0 +1,530 @@
+{
+  "_como_funciona": "Fila de assuntos da automação. Ela pega o primeiro 'pendente' que não se parece com nenhum artigo publicado, escreve, publica e marca como 'publicada'. Para sugerir um assunto, acrescente um item com status 'pendente'. Para pular um, mude o status para 'descartada'. Quando a fila acaba, a automação propõe novos assuntos sozinha.",
+  "pautas": [
+    {
+      "id": "p001",
+      "tema": "Pontas duplas: por que aparecem e o que realmente resolve",
+      "palavraChave": "pontas duplas o que fazer",
+      "categoria": "tratamentos",
+      "publico": "ambos",
+      "produtos": [
+        "reparacao-maxima"
+      ],
+      "angulo": "Explicar a causa (desgaste da cutícula, calor, atrito), deixar claro que só o corte remove e o que os produtos fazem.",
+      "status": "pendente"
+    },
+    {
+      "id": "p002",
+      "tema": "Frizz: as causas mais comuns e como controlar no dia a dia",
+      "palavraChave": "como controlar frizz",
+      "categoria": "tratamentos",
+      "publico": "casa",
+      "produtos": [
+        "h2-seven",
+        "reparacao-maxima"
+      ],
+      "angulo": "Umidade do ar, atrito, porosidade, carga elétrica do fio; rotina prática.",
+      "status": "pendente"
+    },
+    {
+      "id": "p003",
+      "tema": "Porosidade do cabelo: o que é e como ela muda a escolha dos produtos",
+      "palavraChave": "porosidade capilar",
+      "categoria": "tratamentos",
+      "publico": "ambos",
+      "produtos": [
+        "h2-seven",
+        "result-protect"
+      ],
+      "angulo": "Explicar porosidade com base em fontes científicas, sem testes caseiros sem respaldo.",
+      "status": "pendente"
+    },
+    {
+      "id": "p004",
+      "tema": "Cabelo quebrando: diferença entre queda e quebra e o que fazer",
+      "palavraChave": "cabelo quebrando o que fazer",
+      "categoria": "tratamentos",
+      "publico": "ambos",
+      "produtos": [
+        "b-toox"
+      ],
+      "angulo": "Diferenciar queda (raiz, procurar dermatologista) de quebra (haste, química e calor).",
+      "status": "pendente"
+    },
+    {
+      "id": "p005",
+      "tema": "Queda de cabelo: quando é normal e quando procurar um dermatologista",
+      "palavraChave": "queda de cabelo quando procurar dermatologista",
+      "categoria": "tratamentos",
+      "publico": "casa",
+      "produtos": [],
+      "angulo": "Orientação baseada em sociedades médicas; nunca prometer tratamento de queda com cosmético.",
+      "status": "pendente"
+    },
+    {
+      "id": "p006",
+      "tema": "Como lavar o cabelo do jeito certo: shampoo, condicionador e enxágue",
+      "palavraChave": "como lavar o cabelo corretamente",
+      "categoria": "tratamentos",
+      "publico": "casa",
+      "produtos": [
+        "shampoo-condicionador"
+      ],
+      "angulo": "Passo a passo, quantidade, couro cabeludo vs comprimento.",
+      "status": "pendente"
+    },
+    {
+      "id": "p007",
+      "tema": "Com que frequência lavar o cabelo: o que considerar",
+      "palavraChave": "de quanto em quanto tempo lavar o cabelo",
+      "categoria": "tratamentos",
+      "publico": "casa",
+      "produtos": [
+        "shampoo-condicionador"
+      ],
+      "angulo": "Oleosidade, tipo de fio, química recente; sem regra única.",
+      "status": "pendente"
+    },
+    {
+      "id": "p008",
+      "tema": "Condicionador: para que serve e por que não pular essa etapa",
+      "palavraChave": "para que serve o condicionador",
+      "categoria": "tratamentos",
+      "publico": "casa",
+      "produtos": [
+        "shampoo-condicionador"
+      ],
+      "angulo": "Carga elétrica, atrito, cutícula, com fonte científica.",
+      "status": "pendente"
+    },
+    {
+      "id": "p009",
+      "tema": "Touca térmica na hidratação: faz diferença?",
+      "palavraChave": "touca térmica hidratação",
+      "categoria": "tratamentos",
+      "publico": "ambos",
+      "produtos": [
+        "h2-seven"
+      ],
+      "angulo": "Explicar o uso indicado na ficha da H2 Seven e o que a ciência diz sobre calor e penetração.",
+      "status": "pendente"
+    },
+    {
+      "id": "p010",
+      "tema": "Cronograma capilar: como montar sem exagerar na proteína",
+      "palavraChave": "cronograma capilar como montar",
+      "categoria": "tratamentos",
+      "publico": "casa",
+      "produtos": [
+        "h2-seven",
+        "b-toox"
+      ],
+      "angulo": "Rodízio de tratamentos guiado pela resposta do fio.",
+      "status": "pendente"
+    },
+    {
+      "id": "p011",
+      "tema": "Cabelo loiro e descolorido: cuidados para manter o fio forte",
+      "palavraChave": "cuidados cabelo loiro descolorido",
+      "categoria": "tratamentos",
+      "publico": "ambos",
+      "produtos": [
+        "b-toox",
+        "h2-seven"
+      ],
+      "angulo": "Porosidade, calor, intervalo entre químicas; B-Toox indicado para loiros na ficha.",
+      "status": "pendente"
+    },
+    {
+      "id": "p012",
+      "tema": "Sol, piscina e mar: como proteger o cabelo no verão",
+      "palavraChave": "proteger cabelo sol piscina",
+      "categoria": "tratamentos",
+      "publico": "casa",
+      "produtos": [
+        "reparacao-maxima",
+        "h2-seven"
+      ],
+      "angulo": "Radiação UV e cloro no fio com fonte; cuidados práticos.",
+      "status": "pendente"
+    },
+    {
+      "id": "p013",
+      "tema": "Cabelo no inverno: banho quente, ressecamento e frizz",
+      "palavraChave": "cabelo ressecado no inverno",
+      "categoria": "tratamentos",
+      "publico": "casa",
+      "produtos": [
+        "h2-seven"
+      ],
+      "angulo": "Água quente, ar seco, rotina.",
+      "status": "pendente"
+    },
+    {
+      "id": "p014",
+      "tema": "Secador de cabelo: como usar sem estragar o fio",
+      "palavraChave": "como usar secador sem danificar",
+      "categoria": "tratamentos",
+      "publico": "casa",
+      "produtos": [
+        "reparacao-maxima"
+      ],
+      "angulo": "Distância, movimento, temperatura, protetor, com fonte científica.",
+      "status": "pendente"
+    },
+    {
+      "id": "p015",
+      "tema": "Prancha: temperatura, número de passadas e mechas finas",
+      "palavraChave": "como usar prancha sem queimar o cabelo",
+      "categoria": "tratamentos",
+      "publico": "ambos",
+      "produtos": [
+        "reparacao-maxima"
+      ],
+      "angulo": "Dano térmico com fontes; não inventar temperatura ideal sem fonte.",
+      "status": "pendente"
+    },
+    {
+      "id": "p016",
+      "tema": "Escova progressiva em cabelo cacheado: o que esperar do resultado",
+      "palavraChave": "progressiva em cabelo cacheado",
+      "categoria": "escova-progressiva",
+      "publico": "ambos",
+      "produtos": [
+        "thermo-plex"
+      ],
+      "angulo": "Curvaturas 2A a 3C, Thermo-Plex, teste de mecha, expectativa realista.",
+      "status": "pendente"
+    },
+    {
+      "id": "p017",
+      "tema": "Escova progressiva em cabelo crespo: o que muda na aplicação",
+      "palavraChave": "progressiva em cabelo crespo",
+      "categoria": "escova-progressiva",
+      "publico": "ambos",
+      "produtos": [
+        "extreme-liss"
+      ],
+      "angulo": "Curvaturas 4A a 4C, Extreme Liss, base ácida, cuidados.",
+      "status": "pendente"
+    },
+    {
+      "id": "p018",
+      "tema": "Progressiva, selagem e botox capilar: qual a diferença",
+      "palavraChave": "diferença entre progressiva selagem e botox",
+      "categoria": "escova-progressiva",
+      "publico": "ambos",
+      "produtos": [
+        "thermo-plex",
+        "b-toox"
+      ],
+      "angulo": "Comparar objetivos e procedimentos sem prometer resultados.",
+      "status": "pendente"
+    },
+    {
+      "id": "p019",
+      "tema": "Retoque de raiz na progressiva: quando fazer",
+      "palavraChave": "retoque de raiz progressiva",
+      "categoria": "escova-progressiva",
+      "publico": "ambos",
+      "produtos": [
+        "thermo-plex",
+        "extreme-liss"
+      ],
+      "angulo": "Intervalo mínimo de 60 dias da ficha, sobreposição de química, avaliação profissional.",
+      "status": "pendente"
+    },
+    {
+      "id": "p020",
+      "tema": "Por que a progressiva não pegou: causas comuns",
+      "palavraChave": "progressiva não pegou",
+      "categoria": "escova-progressiva",
+      "publico": "salao",
+      "produtos": [
+        "thermo-plex",
+        "extreme-liss"
+      ],
+      "angulo": "Limpeza insuficiente, tempo de pausa, mechas grossas, prancha; seguir o rótulo.",
+      "status": "pendente"
+    },
+    {
+      "id": "p021",
+      "tema": "Cheiro e fumaça na progressiva: quando é sinal de alerta",
+      "palavraChave": "fumaça na progressiva é normal",
+      "categoria": "escova-progressiva",
+      "publico": "ambos",
+      "produtos": [],
+      "angulo": "Alertas da Anvisa, sinais de irregularidade, o que fazer.",
+      "status": "pendente"
+    },
+    {
+      "id": "p022",
+      "tema": "Progressiva na gravidez e amamentação: o que dizem as fichas e os órgãos de saúde",
+      "palavraChave": "progressiva na gravidez pode",
+      "categoria": "escova-progressiva",
+      "publico": "casa",
+      "produtos": [],
+      "angulo": "Fichas não recomendam; buscar posição de órgãos de saúde; orientar consulta médica.",
+      "status": "pendente"
+    },
+    {
+      "id": "p023",
+      "tema": "Escova progressiva em adolescentes: idade e cuidados",
+      "palavraChave": "progressiva em criança e adolescente",
+      "categoria": "escova-progressiva",
+      "publico": "casa",
+      "produtos": [],
+      "angulo": "Fichas não recomendam para crianças; fontes oficiais.",
+      "status": "pendente"
+    },
+    {
+      "id": "p024",
+      "tema": "Como ler o rótulo de um cosmético capilar",
+      "palavraChave": "como ler rótulo de cosmético",
+      "categoria": "ingredientes",
+      "publico": "ambos",
+      "produtos": [],
+      "angulo": "Lista de ingredientes INCI, ordem, advertências, registro e notificação com fonte da Anvisa.",
+      "status": "pendente"
+    },
+    {
+      "id": "p025",
+      "tema": "Queratina no cabelo: o que é e o que ela faz nas fórmulas",
+      "palavraChave": "queratina para cabelo o que faz",
+      "categoria": "ingredientes",
+      "publico": "ambos",
+      "produtos": [
+        "b-toox",
+        "thermo-plex"
+      ],
+      "angulo": "Estrutura do fio e uso em fórmulas, com fontes.",
+      "status": "pendente"
+    },
+    {
+      "id": "p026",
+      "tema": "Óleo de argan: o que a pesquisa mostra sobre o uso no cabelo",
+      "palavraChave": "óleo de argan no cabelo benefícios",
+      "categoria": "ingredientes",
+      "publico": "ambos",
+      "produtos": [
+        "reparacao-maxima"
+      ],
+      "angulo": "Aprofundar estudos publicados; não repetir o artigo geral de ativos.",
+      "status": "pendente"
+    },
+    {
+      "id": "p027",
+      "tema": "Silicone no cabelo: faz mal ou protege?",
+      "palavraChave": "silicone faz mal para o cabelo",
+      "categoria": "ingredientes",
+      "publico": "casa",
+      "produtos": [
+        "reparacao-maxima"
+      ],
+      "angulo": "Dimeticona, filme protetor, acúmulo e limpeza, com fontes.",
+      "status": "pendente"
+    },
+    {
+      "id": "p028",
+      "tema": "Ácido hialurônico no cabelo: o que se sabe até agora",
+      "palavraChave": "ácido hialurônico no cabelo",
+      "categoria": "ingredientes",
+      "publico": "ambos",
+      "produtos": [
+        "result-protect"
+      ],
+      "angulo": "Detalhar a pesquisa disponível e seus limites.",
+      "status": "pendente"
+    },
+    {
+      "id": "p029",
+      "tema": "Extrato de algas em máscaras capilares: para que serve",
+      "palavraChave": "extrato de algas cabelo",
+      "categoria": "ingredientes",
+      "publico": "casa",
+      "produtos": [
+        "h2-seven"
+      ],
+      "angulo": "Buscar fontes sobre algas em cosméticos; ser honesto se a evidência for pouca.",
+      "status": "pendente"
+    },
+    {
+      "id": "p030",
+      "tema": "Proteína do leite em shampoos: o que ela faz",
+      "palavraChave": "proteína do leite shampoo",
+      "categoria": "ingredientes",
+      "publico": "ambos",
+      "produtos": [
+        "shampoo-condicionador"
+      ],
+      "angulo": "Proteínas hidrolisadas em cosméticos com fonte.",
+      "status": "pendente"
+    },
+    {
+      "id": "p031",
+      "tema": "Tensoativos: por que alguns shampoos ressecam mais",
+      "palavraChave": "shampoo resseca o cabelo",
+      "categoria": "ingredientes",
+      "publico": "casa",
+      "produtos": [
+        "shampoo-condicionador"
+      ],
+      "angulo": "Tensoativos aniônicos, carga elétrica e frizz, com fonte científica.",
+      "status": "pendente"
+    },
+    {
+      "id": "p032",
+      "tema": "pH do cabelo e dos cosméticos: por que importa",
+      "palavraChave": "ph do cabelo",
+      "categoria": "ingredientes",
+      "publico": "ambos",
+      "produtos": [
+        "shampoo-condicionador"
+      ],
+      "angulo": "pH e carga do fio com fonte; sem números sem fonte.",
+      "status": "pendente"
+    },
+    {
+      "id": "p033",
+      "tema": "Comprar kit de progressiva de 5 litros: quando compensa para o salão",
+      "palavraChave": "kit progressiva 5 litros vale a pena",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [
+        "thermo-plex",
+        "extreme-liss"
+      ],
+      "angulo": "Volume de atendimentos, validade, armazenamento; sem inventar rendimento do 5 L.",
+      "status": "pendente"
+    },
+    {
+      "id": "p034",
+      "tema": "Como armazenar cosméticos no salão: luz, calor e validade",
+      "palavraChave": "como armazenar cosméticos no salão",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [],
+      "angulo": "Orientações de rótulo (evitar sol e calor), validade, fontes sanitárias.",
+      "status": "pendente"
+    },
+    {
+      "id": "p035",
+      "tema": "Ficha de anamnese capilar: o que perguntar antes da química",
+      "palavraChave": "ficha de anamnese capilar",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [],
+      "angulo": "Histórico de química, alergias, gestação, couro cabeludo; fontes sanitárias.",
+      "status": "pendente"
+    },
+    {
+      "id": "p036",
+      "tema": "Biossegurança no salão: luvas, ventilação e cuidados com químicos",
+      "palavraChave": "biossegurança salão de beleza",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [],
+      "angulo": "Normas e orientações de vigilância sanitária com fonte.",
+      "status": "pendente"
+    },
+    {
+      "id": "p037",
+      "tema": "Como fotografar o antes e depois no salão com autorização da cliente",
+      "palavraChave": "foto antes e depois salão autorização",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [],
+      "angulo": "Direito de imagem e LGPD com fontes oficiais.",
+      "status": "pendente"
+    },
+    {
+      "id": "p038",
+      "tema": "WhatsApp no salão: como organizar agenda e pós-atendimento",
+      "palavraChave": "whatsapp para salão de beleza",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [],
+      "angulo": "Boas práticas, LGPD, mensagens de retorno.",
+      "status": "pendente"
+    },
+    {
+      "id": "p039",
+      "tema": "Como calcular a comissão da equipe no salão",
+      "palavraChave": "como calcular comissão salão",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [],
+      "angulo": "Fontes do Sebrae; sem números inventados.",
+      "status": "pendente"
+    },
+    {
+      "id": "p040",
+      "tema": "MEI cabeleireira: o que saber para formalizar o salão",
+      "palavraChave": "mei cabeleireira",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [],
+      "angulo": "Regras oficiais do Portal do Empreendedor; conferir atividades permitidas.",
+      "status": "pendente"
+    },
+    {
+      "id": "p041",
+      "tema": "Salão parceiro: o que é a Lei do Salão Parceiro",
+      "palavraChave": "lei salão parceiro",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [],
+      "angulo": "Lei 13.352/2016 com fonte oficial.",
+      "status": "pendente"
+    },
+    {
+      "id": "p042",
+      "tema": "Como montar um kit de manutenção para a cliente depois da química",
+      "palavraChave": "kit de manutenção pós química",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [
+        "h2-seven",
+        "reparacao-maxima",
+        "shampoo-condicionador"
+      ],
+      "angulo": "Dica do Sebrae de kits de manutenção; produtos certos por serviço.",
+      "status": "pendente"
+    },
+    {
+      "id": "p043",
+      "tema": "Como explicar o preço da progressiva para a cliente",
+      "palavraChave": "como explicar preço da progressiva",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [
+        "thermo-plex",
+        "extreme-liss"
+      ],
+      "angulo": "Tempo, produto, técnica; transparência.",
+      "status": "pendente"
+    },
+    {
+      "id": "p044",
+      "tema": "Lavatório do salão: como escolher shampoo e condicionador de uso diário",
+      "palavraChave": "shampoo para lavatório de salão",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [
+        "shampoo-condicionador"
+      ],
+      "angulo": "Rendimento, fórmula suave, custo por lavagem calculado pela própria cliente.",
+      "status": "pendente"
+    },
+    {
+      "id": "p045",
+      "tema": "Como comprar cosméticos para salão com frete grátis e pagar com Pix ou boleto",
+      "palavraChave": "comprar cosméticos para salão online",
+      "categoria": "para-saloes",
+      "publico": "salao",
+      "produtos": [],
+      "angulo": "Como funciona o pedido Seven Gold (WhatsApp, pagamento, envio) e cuidados ao comprar online.",
+      "status": "pendente"
+    }
+  ]
+}

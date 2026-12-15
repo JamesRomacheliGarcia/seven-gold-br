@@ -1,0 +1,128 @@
+/* ── Blog Seven Gold ─────────────────────────────────────────────────────
+   Usa os tokens do estilo.css (preto, branco quebrado, dourado só como detalhe,
+   Gloock nos títulos, Public Sans no texto). Aqui só o que é do blog. */
+
+.pular { position: absolute; left: -9999px; top: 0; z-index: 100; background: var(--acento); color: var(--acento-texto); padding: var(--e3) var(--e4); border-radius: var(--raio); }
+.pular:focus { left: var(--gutter); top: var(--e3); }
+
+/* No blog o topo já nasce sólido: não há filme por trás dele */
+.pagina-blog .topo { background: var(--fundo); border-color: var(--linha); }
+.pagina-blog main { padding-top: 76px; }
+.menu a[aria-current="page"] { color: var(--texto); }
+
+.sobretitulo { margin: 0 0 var(--e3); font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acento); }
+.sobretitulo a { color: inherit; text-decoration: none; }
+.sobretitulo a:hover { text-decoration: underline; text-underline-offset: 0.25em; }
+
+/* Migalhas de pão */
+.migalhas ol { list-style: none; margin: 0 0 var(--e6); padding: 0; display: flex; flex-wrap: wrap; gap: var(--e2); font-size: 14px; color: var(--texto-3); }
+.migalhas li + li::before { content: "/"; margin-right: var(--e2); color: var(--texto-3); }
+.migalhas a { color: var(--texto-2); text-decoration: none; }
+.migalhas a:hover { color: var(--texto); text-decoration: underline; text-underline-offset: 0.25em; }
+
+/* ── Capa do blog e categorias ────────────────────────────────────────── */
+.blog-cabeca { padding-block: clamp(48px, 9vh, 112px) var(--e7); }
+.blog-cabeca h1 { max-width: 20ch; font-size: clamp(36px, 5vw, 76px); }
+.blog-cabeca h1::before, .artigo-cabeca h1::before { content: ""; display: block; width: 56px; height: 1px; background: var(--acento); margin-bottom: var(--e6); }
+.blog-intro { max-width: 58ch; font-size: clamp(17px, 1.3vw, 20px); margin-bottom: var(--e6); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--e2); }
+.chip {
+  display: inline-flex; align-items: center; min-height: 40px; padding: var(--e2) var(--e4);
+  border: 1px solid var(--linha-forte); border-radius: 999px; font-size: 15px; color: var(--texto-2); text-decoration: none;
+  transition: border-color var(--rapido) var(--ease), color var(--rapido) var(--ease);
+}
+.chip:hover { border-color: var(--acento); color: var(--texto); }
+.chip[aria-current="page"] { border-color: var(--acento); color: var(--texto); }
+
+/* Destaque: o artigo mais novo */
+.destaque { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--e8); align-items: center; padding-bottom: var(--e9); }
+.destaque-foto { display: block; aspect-ratio: 1200 / 630; overflow: hidden; background: var(--superficie); }
+.destaque-foto img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--medio) var(--ease); }
+.destaque-foto:hover img { transform: scale(1.02); }
+.destaque h2 { font-size: clamp(28px, 3vw, 44px); margin-bottom: var(--e4); }
+.destaque h2 a, .cartao-titulo a { text-decoration: none; }
+.destaque h2 a:hover, .cartao-titulo a:hover { text-decoration: underline; text-decoration-color: var(--acento); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+
+/* Grade de cartões */
+.lista-artigos { padding-top: var(--e8); }
+.grade-cartoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: var(--e8) var(--e6); }
+.cartao { display: flex; flex-direction: column; }
+.cartao-foto { display: block; aspect-ratio: 1200 / 630; overflow: hidden; background: var(--superficie); margin-bottom: var(--e5); }
+.cartao-foto img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--medio) var(--ease); }
+.cartao-foto:hover img { transform: scale(1.03); }
+.cartao-titulo { font-size: clamp(22px, 1.8vw, 28px); line-height: 1.18; margin-bottom: var(--e3); }
+.cartao-resumo { font-size: 16px; margin-bottom: var(--e3); }
+.cartao-meta { margin: 0; margin-top: auto; font-size: 14px; color: var(--texto-3); }
+
+/* ── Artigo ───────────────────────────────────────────────────────────── */
+.artigo-cabeca { padding-block: clamp(40px, 7vh, 96px) var(--e7); }
+.artigo-cabeca h1 { max-width: 22ch; font-size: clamp(34px, 4.6vw, 68px); }
+.artigo-resumo { max-width: 60ch; font-size: clamp(18px, 1.4vw, 22px); line-height: 1.5; color: var(--texto); margin-bottom: var(--e5); }
+.artigo-meta { font-size: 14px; color: var(--texto-3); margin: 0; }
+
+.artigo-capa { margin: 0 auto var(--e8); max-width: calc(var(--largura) - 2 * var(--gutter)); aspect-ratio: 1200 / 630; overflow: hidden; background: var(--superficie); }
+.artigo-capa img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1280px) { .artigo-capa { margin-inline: var(--gutter); } }
+
+.artigo-grade { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 8fr); gap: var(--e9); align-items: start; padding-bottom: var(--e9); }
+.artigo-sumario { position: sticky; top: 104px; font-size: 15px; }
+.artigo-sumario-titulo { color: var(--texto-3); margin-bottom: var(--e3); font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; }
+.artigo-sumario ol { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--linha); }
+.artigo-sumario li a { display: block; padding: var(--e2) 0 var(--e2) var(--e4); color: var(--texto-2); text-decoration: none; line-height: 1.4; }
+.artigo-sumario li a:hover { color: var(--texto); box-shadow: inset 1px 0 0 var(--acento); }
+
+/* Texto longo: medida de leitura confortável */
+.artigo-corpo { max-width: 70ch; font-size: clamp(17px, 1.15vw, 19px); line-height: 1.75; }
+.artigo-corpo > p, .artigo-corpo li { color: var(--texto-2); }
+.artigo-corpo strong { color: var(--texto); font-weight: 500; }
+.artigo-corpo h2 { font-size: clamp(26px, 2.4vw, 36px); margin: var(--e8) 0 var(--e4); scroll-margin-top: 96px; }
+.artigo-corpo h2::before { content: ""; display: block; width: 40px; height: 1px; background: var(--acento); margin-bottom: var(--e5); }
+.artigo-corpo h3 { font-size: clamp(20px, 1.6vw, 24px); margin: var(--e6) 0 var(--e3); color: var(--texto); }
+.artigo-corpo ul, .artigo-corpo ol { padding-left: 1.2em; margin: 0 0 var(--e5); }
+.artigo-corpo li { margin-bottom: var(--e2); padding-left: var(--e1); }
+.artigo-corpo li::marker { color: var(--acento); }
+.artigo-corpo .link { color: var(--texto); text-decoration-color: var(--acento); }
+.nota { margin: var(--e6) 0; padding: var(--e5) var(--e5); border-left: 2px solid var(--acento); background: var(--superficie); }
+.nota p { margin: 0; color: var(--texto); }
+
+.artigo-perguntas { margin-top: var(--e8); }
+.artigo-perguntas .pergunta summary { font-size: 18px; }
+.artigo-perguntas .pergunta p { color: var(--texto-2); }
+
+.artigo-cta { margin: var(--e8) 0; padding: var(--e6); background: var(--superficie); border: 1px solid var(--linha); border-radius: var(--raio); }
+.artigo-cta-titulo { font-family: var(--fonte-titulo); font-size: clamp(24px, 2vw, 30px); line-height: 1.2; color: var(--texto); margin-bottom: var(--e3); }
+
+.artigo-fontes h2 { font-size: clamp(22px, 1.8vw, 28px); }
+.artigo-fontes ol { font-size: 15px; line-height: 1.6; }
+.artigo-fontes li { overflow-wrap: anywhere; }
+.artigo-aviso { margin-top: var(--e6); font-size: 14px; color: var(--texto-3); }
+
+/* Produtos citados: vitrine clara, como no site */
+.cta-produtos h2 { max-width: none; }
+.cta-lista { list-style: none; margin: var(--e6) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: var(--e5) var(--e7); }
+.cta-produto { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: var(--e5); align-items: center; padding: var(--e5) 0; border-top: 1px solid var(--claro-linha); }
+.cta-produto img { width: 120px; height: auto; aspect-ratio: 1; object-fit: contain; }
+.cta-produto h3 { margin-bottom: var(--e1); }
+.cta-produto p { margin: 0; font-size: 15px; }
+.cta-produto .link { display: inline-block; margin-top: var(--e3); font-size: 15px; }
+.cta-nota { margin-top: var(--e6); font-size: 15px; }
+
+.relacionados h2 { margin-bottom: var(--e7); }
+
+/* ── Celular e tablet ─────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .destaque, .artigo-grade { grid-template-columns: minmax(0, 1fr); gap: var(--e6); }
+  .artigo-sumario { position: static; }
+}
+@media (max-width: 760px) {
+  .pagina-blog main { padding-top: 68px; }
+  .artigo-capa { margin-inline: 0; max-width: none; }
+  .cta-produto { grid-template-columns: 88px minmax(0, 1fr); }
+  .cta-produto img { width: 88px; }
+  .artigo-cta { padding: var(--e5); }
+}
+@media print {
+  .topo, .whats, .artigo-sumario, .cta-produtos, .relacionados, .rodape, .artigo-cta { display: none !important; }
+  body { background: #fff; color: #000; }
+  .artigo-corpo > p, .artigo-corpo li, .artigo-resumo { color: #000; }
+}

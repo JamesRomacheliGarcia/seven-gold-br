@@ -1,0 +1,42 @@
+{
+  "dominio": "https://www.sevengoldbr.com",
+  "nome": "Seven Gold BR",
+  "blogNome": "Blog Seven Gold",
+  "blogDescricao": "Respostas claras sobre escova progressiva, tratamentos capilares e rotina de salão, da Seven Gold BR, de Marília-SP.",
+  "whatsapp": "5514981336765",
+  "whatsappTexto": "(14) 98133-6765",
+  "email": "atendimentosevengold@gmail.com",
+  "instagram": "https://www.instagram.com/sevengoldbr",
+  "facebook": "https://www.facebook.com/sevengoldbr",
+  "cidade": "Marília",
+  "estado": "SP",
+  "metaPixel": "128569519451542",
+  "capas": {
+    "fio": { "arquivo": "capa-fio", "alt": "Pente de dentes largos deslizando por cabelo liso e escuro num salão à noite" },
+    "salao": { "arquivo": "capa-salao", "alt": "Bancada de salão à noite com cadeira de couro preto, espelho de moldura dourada e luminária acesa" },
+    "aplicacao": { "arquivo": "capa-aplicacao", "alt": "Mãos de profissional espalhando produto em mechas de cabelo escuro" },
+    "cliente": { "arquivo": "capa-cliente", "alt": "Cliente de cabelo longo e liso sentada na cadeira do salão, de costas, diante do espelho" }
+  },
+  "categorias": {
+    "escova-progressiva": {
+      "nome": "Escova progressiva",
+      "descricao": "Como a progressiva funciona, qual kit escolher, cuidados antes e depois e o que diz a Anvisa sobre alisantes.",
+      "capa": "fio"
+    },
+    "tratamentos": {
+      "nome": "Tratamentos e cuidados",
+      "descricao": "Hidratação, reconstrução, máscaras, protetor térmico e a rotina de cuidado entre uma química e outra.",
+      "capa": "aplicacao"
+    },
+    "ingredientes": {
+      "nome": "Ativos e ingredientes",
+      "descricao": "O que fazem o óleo de argan, a queratina, o ácido hialurônico e outros ativos dos cosméticos capilares, com fontes.",
+      "capa": "cliente"
+    },
+    "para-saloes": {
+      "nome": "Para salões",
+      "descricao": "Custo por aplicação, revenda, compra de kits profissionais e rotina de bancada para cabeleireiros.",
+      "capa": "salao"
+    }
+  }
+}

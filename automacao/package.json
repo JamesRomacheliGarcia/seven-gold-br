@@ -1,0 +1,16 @@
+{
+  "name": "seven-gold-blog-automacao",
+  "private": true,
+  "type": "module",
+  "description": "Gera e publica um artigo por dia no blog da Seven Gold BR.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "gerar-site": "node gerar-site.mjs",
+    "novo-artigo": "node novo-artigo.mjs",
+    "simular": "node novo-artigo.mjs --simular --forcar",
+    "testar": "node --test testes/"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.21.0"
+  }
+}

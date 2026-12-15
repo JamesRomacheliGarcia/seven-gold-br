@@ -1,0 +1,17 @@
+{
+  "notas": "- A revisão de Gavazzoni Dias (2015) descreve que danos na cutícula aumentam a fragilidade e a quebra do fio | fonte: https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/ | International Journal of Trichology, 2015\n- O mesmo texto recomenda protetor térmico à base de silicone antes do secador e da prancha | fonte: https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/\n- Estudo de Marsh e colaboradores mostrou que o pantenol penetra no córtex e aumenta a resistência à ruptura | fonte: https://pubmed.ncbi.nlm.nih.gov/40905518/ | International Journal of Cosmetic Science\nLACUNAS: não há estudo que mostre produto capaz de unir de novo uma ponta aberta.",
+  "fontes": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/",
+      "titulo": "Hair Cosmetics: An Overview"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40905518/",
+      "titulo": "Strengthening benefits of panthenol for hair"
+    }
+  ],
+  "trechos": [
+    "Hair cosmetics are an important tool in the treatment of hair and scalp disorders and the dermatologist should be familiar with them.",
+    "Small molecules, like panthenol have been shown to penetrate hair. However, their interactions with the protein structures of hair have not been well studied."
+  ]
+}

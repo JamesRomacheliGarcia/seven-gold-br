@@ -1,0 +1,113 @@
+{
+  "_fonte": "Preços e nomes: index.html do site (14/12/2026). Fatos técnicos: fichas da Seven Gold em Desktop/SEVEN GOLD/Descrições de Produtos e rótulos novos. A automação só pode afirmar sobre os produtos o que está aqui.",
+  "produtos": [
+    {
+      "id": "thermo-plex",
+      "nome": "Kit Escova Progressiva Thermo-Plex",
+      "imagem": "/assets/produtos/thermo-plex.webp",
+      "uso": "profissional",
+      "resumo": "Shampoo dilatador e gloss disciplinador, com óleo de argan",
+      "versoes": [["300 ml", "R$ 40"], ["1 L", "R$ 120"], ["5 L", "R$ 450"]],
+      "fatos": [
+        "Indicado pelo fabricante para cabelos com curvatura de 2A a 3C (ondulados e cacheados).",
+        "Kit com Shampoo Dilatador (passo 1) e Gloss Disciplinador (passo 2); ativos citados na ficha: óleo de argan, queratina e blend de proteínas.",
+        "Rendimento médio informado na ficha do kit 2 x 1 litro: cerca de 15 aplicações, variando com comprimento e volume do cabelo.",
+        "Durabilidade informada: até 90 dias. Não reaplicar em menos de 60 dias.",
+        "Modo de uso da ficha: shampoo dilatador duas vezes com pausa de 5 minutos; gloss a 0,5 cm do couro cabeludo; pausa de 30 a 40 minutos sem enxaguar; secar, escovar e passar a prancha de 12 a 15 vezes em mechas finas; esperar esfriar 5 minutos e enxaguar.",
+        "A lavagem no mesmo dia é obrigatória, segundo a ficha.",
+        "Ficha recomenda finalizar enluvando a Máscara Cicatrizante Result Protect.",
+        "Uso profissional. Não recomendado para gestantes, lactantes e crianças. Evitar coloração 15 dias antes e 15 dias depois. Fazer teste de mecha e de toque, inclusive em reaplicações. Usar luvas. Não aplicar em couro cabeludo irritado ou ferido.",
+        "Pode ser aplicado em cabelos com luzes, segundo a ficha."
+      ]
+    },
+    {
+      "id": "extreme-liss",
+      "nome": "Kit Escova Progressiva Extreme Liss",
+      "imagem": "/assets/produtos/extreme-liss.webp",
+      "uso": "profissional",
+      "resumo": "Shampoo de limpeza profunda e gloss antifrizz, com óleo de argan",
+      "versoes": [["300 ml", "R$ 40"], ["1 L", "R$ 120"], ["5 L", "R$ 450"]],
+      "fatos": [
+        "Indicado pelo fabricante para cabelos com curvatura de 4A a 4C (crespos).",
+        "A ficha descreve base ácida e diz que dispensa o uso de relaxamento.",
+        "Kit com Shampoo Dilatador (passo 1) e Gloss Disciplinador Extreme Liss (passo 2); ativos citados: óleo de argan, queratina e blend de proteínas.",
+        "Rendimento médio informado na ficha do kit 2 x 1 litro: cerca de 15 aplicações, variando com comprimento e volume do cabelo.",
+        "Durabilidade informada: até 90 dias. Não reaplicar em menos de 60 dias.",
+        "Mesmo modo de uso do Thermo-Plex: pausa de 30 a 40 minutos, prancha de 12 a 15 vezes por mecha fina, enxágue no mesmo dia.",
+        "Uso profissional. Mesmas advertências do Thermo-Plex (gestantes, lactantes, crianças, coloração 15 dias antes e depois, teste de mecha, luvas)."
+      ]
+    },
+    {
+      "id": "result-protect",
+      "nome": "Máscara Cicatrizante Result Protect",
+      "imagem": "/assets/produtos/result-protect.webp",
+      "uso": "profissional",
+      "resumo": "Ácido hialurônico e manteiga de karité",
+      "versoes": [["300 g", "R$ 40"], ["500 g", "R$ 70"]],
+      "fatos": [
+        "Rótulo novo: ácido hialurônico e manteiga de karité.",
+        "Máscara para usar no enxágue de procedimentos químicos, como progressiva; as fichas das progressivas recomendam enluvá-la depois do enxágue.",
+        "Aplicada no salão."
+      ]
+    },
+    {
+      "id": "b-toox",
+      "nome": "B-Toox",
+      "imagem": "/assets/produtos/b-toox.webp",
+      "uso": "profissional",
+      "resumo": "Máscara de reposição de massa capilar",
+      "versoes": [["1 kg", "R$ 100"]],
+      "fatos": [
+        "Ativos principais citados na ficha: óleo de argan, queratina e proteínas.",
+        "Indicado para cabelos danificados e com frizz; a ficha diz que é compatível com qualquer química e cita cabelos loiros.",
+        "Modo de uso da ficha: cabelo limpo e úmido, aplicar no comprimento e pontas, pentear para uniformizar, agir de 20 a 25 minutos, enxaguar 50%, escovar e passar a prancha. Lavagem no mesmo dia obrigatória.",
+        "Uso profissional. Não recomendado para gestantes, lactantes e crianças. Evitar coloração 15 dias antes e depois. Teste de mecha e sensibilidade, luvas."
+      ]
+    },
+    {
+      "id": "h2-seven",
+      "nome": "Hidratação Intensiva H2 Seven",
+      "imagem": "/assets/produtos/h2-seven.webp",
+      "uso": "salao-e-casa",
+      "resumo": "Hidratação para o lavatório e para o uso diário",
+      "versoes": [["300 g", "R$ 40"], ["500 g", "R$ 70"]],
+      "fatos": [
+        "Máscara de hidratação; a ficha cita extrato de algas.",
+        "Modo de uso da ficha: aplicar nos cabelos lavados, massagear mecha a mecha por 3 minutos e enxaguar; para mais efeito, touca térmica por 15 minutos.",
+        "Serve ao salão e ao uso em casa."
+      ]
+    },
+    {
+      "id": "reparacao-maxima",
+      "nome": "Fluido Reparação Máxima",
+      "imagem": "/assets/produtos/reparacao-maxima.webp",
+      "uso": "salao-e-casa",
+      "resumo": "Reparador de pontas e protetor térmico, com óleo de argan e D-pantenol",
+      "versoes": [["150 ml", "R$ 50"]],
+      "fatos": [
+        "Frasco spray de 150 ml.",
+        "Reparador de pontas e protetor térmico, com óleo de argan e D-pantenol.",
+        "Revenda para salões: levando 5 unidades, cada uma sai por R$ 20."
+      ]
+    },
+    {
+      "id": "shampoo-condicionador",
+      "nome": "Kit Shampoo e Condicionador",
+      "imagem": "/assets/produtos/shampoo-condicionador.webp",
+      "uso": "salao-e-casa",
+      "resumo": "Um litro de cada",
+      "versoes": [["1 L + 1 L", "R$ 60"]],
+      "fatos": [
+        "Shampoo translúcido de bases neutras, com proteína do leite, para limpar sem agredir.",
+        "Condicionador com óleo de cálamo e proteínas; deixar de 2 a 3 minutos e enxaguar.",
+        "Pensado para o lavatório do salão, serve também em casa."
+      ]
+    }
+  ],
+  "loja": [
+    "Pedido pelo WhatsApp (14) 98133-6765.",
+    "Pagamento: cartão de crédito, Pix e boleto. Pedido confirmado após o pagamento.",
+    "Envio para todo o Brasil com frete grátis.",
+    "Sede em Marília-SP."
+  ]
+}

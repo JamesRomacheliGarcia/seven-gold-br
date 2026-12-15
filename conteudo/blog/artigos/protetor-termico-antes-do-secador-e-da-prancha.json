@@ -1,0 +1,54 @@
+{
+  "slug": "protetor-termico-antes-do-secador-e-da-prancha",
+  "hora": "16:00",
+  "titulo": "Protetor térmico: por que usar antes do secador e da prancha (e o que ele não faz)",
+  "tituloSeo": "Protetor térmico: por que usar antes do secador e da prancha",
+  "descricao": "O protetor térmico forma uma película que reduz o dano do calor. Veja como aplicar, o que a ciência diz sobre silicones e pantenol e o limite do produto.",
+  "resumo": "Secador e prancha todo dia cobram o preço no fio. O protetor térmico reduz esse dano, mas não recupera ponta que já abriu. Veja como ele age, como aplicar e o que esperar.",
+  "categoria": "tratamentos",
+  "capa": "fio",
+  "palavraChave": "protetor térmico para cabelo",
+  "tags": [
+    "protetor térmico",
+    "prancha",
+    "secador",
+    "pontas duplas",
+    "pantenol"
+  ],
+  "publico": "casa",
+  "produtos": [
+    "reparacao-maxima"
+  ],
+  "corpo": "Quem usa secador ou prancha com frequência já viu o resultado de pular o protetor térmico: pontas secas, frizz e um brilho que vai sumindo. O produto não é um extra de vaidade. Ele é a barreira entre o calor e a fibra do cabelo.\n\n## Como o protetor térmico age\n\nUma revisão sobre cosméticos capilares, publicada no *International Journal of Trichology*, recomenda usar **protetor térmico à base de silicone** antes do secador e da prancha. Segundo o texto, a dimeticona é o silicone mais usado e forma um filme que protege a fibra contra a abrasão ([Gavazzoni Dias, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/)).\n\nNa prática, essa película reduz o atrito da escova, distribui melhor o calor e diminui a perda de água durante a secagem.\n\n## O papel do pantenol\n\nO D-pantenol, também chamado de pró-vitamina B5, aparece em muitos protetores e finalizadores. Um estudo publicado no *International Journal of Cosmetic Science* marcou o pantenol e mostrou que ele **penetra até o córtex**, a parte interna do fio, e interage com as proteínas do cabelo. Os fios tratados tiveram resistência à ruptura e elasticidade maiores do que os não tratados ([Marsh e colaboradores](https://pubmed.ncbi.nlm.nih.gov/40905518/)).\n\n## Como aplicar\n\n1. **Cabelo úmido, não encharcado:** tire o excesso de água com a toalha.\n2. **Borrife no comprimento e nas pontas**, que são as partes mais antigas e frágeis do fio.\n3. **Penteie** com pente de dentes largos para espalhar.\n4. **Só então use o calor.** Seque com o secador em movimento, sem encostar o bico no fio.\n5. **Antes da prancha**, com o cabelo já seco, reforce nas pontas se o rótulo indicar.\n\nMechas finas e passadas rápidas são mais eficientes que muitas passadas lentas na mesma mecha grossa.\n\n## O que o protetor não faz\n\n- **Não fecha ponta dupla.** A ponta aberta não volta a se unir. O corte remove; o fluido melhora o aspecto e protege o restante do fio para a abertura não subir.\n- **Não torna seguro qualquer calor.** Temperatura alta demais e passadas repetidas continuam danificando, com ou sem produto.\n- **Não substitui o tratamento.** Se o fio já está poroso, a solução passa por hidratação ou reposição de massa. Veja [hidratação, nutrição e reconstrução](/blog/hidratacao-nutricao-e-reconstrucao-qual-a-diferenca/).\n\n## Depois da progressiva também\n\nO liso da progressiva não dispensa a proteção. Quem faz escova em casa entre uma aplicação e outra prolonga o resultado quando usa protetor sempre. O checklist completo está em [cuidados depois da progressiva](/blog/cuidados-depois-da-progressiva/).\n\n## O Fluido Reparação Máxima\n\nO Fluido Reparação Máxima da Seven Gold é **reparador de pontas e protetor térmico** no mesmo frasco spray de 150 ml, com **óleo de argan e D-pantenol**. Custa R$ 50 e serve tanto para o salão quanto para casa. Para salões, levando 5 unidades, cada uma sai por R$ 20; falamos da revenda em [como vender produtos para a cliente levar para casa](/blog/revenda-de-produtos-no-salao-home-care/).\n",
+  "perguntas": [
+    {
+      "pergunta": "Protetor térmico é necessário se uso o secador só às vezes?",
+      "resposta": "Sim. Cada exposição ao calor sem proteção soma dano ao fio. O protetor reduz o atrito e a perda de água durante a secagem."
+    },
+    {
+      "pergunta": "Protetor térmico conserta pontas duplas?",
+      "resposta": "Não. Ponta aberta não volta a se unir; só o corte remove. O produto melhora o aspecto e protege o restante do fio."
+    },
+    {
+      "pergunta": "Passo o protetor no cabelo molhado ou seco?",
+      "resposta": "Antes do secador, no cabelo úmido, sem excesso de água. Antes da prancha, com o cabelo seco, reforçando nas pontas se o rótulo indicar."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Hair Cosmetics: An Overview (M. F. R. Gavazzoni Dias)",
+      "veiculo": "International Journal of Trichology, v. 7, n. 1",
+      "data": "2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+    },
+    {
+      "titulo": "Strengthening benefits of panthenol for hair: mechanistic evidence from advanced spectroscopic techniques (Marsh e colaboradores)",
+      "veiculo": "International Journal of Cosmetic Science",
+      "data": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40905518/"
+    }
+  ],
+  "publicado": "2026-12-14",
+  "atualizado": "2026-12-14",
+  "origem": "lote-inicial"
+}

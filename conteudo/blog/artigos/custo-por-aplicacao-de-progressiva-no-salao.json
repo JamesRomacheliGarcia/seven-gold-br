@@ -1,0 +1,49 @@
+{
+  "slug": "custo-por-aplicacao-de-progressiva-no-salao",
+  "hora": "18:00",
+  "titulo": "Quanto custa cada aplicação de progressiva no salão: como calcular",
+  "tituloSeo": "Custo por aplicação de progressiva: como calcular no salão",
+  "descricao": "Aprenda a calcular o custo de produto por cliente na progressiva, o que somar além do kit e como chegar ao preço do serviço, com base no Sebrae.",
+  "resumo": "Saber quanto de produto vai em cada cliente é o primeiro passo para cobrar certo pela progressiva. Veja a conta com os kits Seven Gold, o que mais entra no custo e onde o Sebrae ajuda.",
+  "categoria": "para-saloes",
+  "capa": "salao",
+  "palavraChave": "custo por aplicação de progressiva",
+  "tags": [
+    "salão",
+    "precificação",
+    "custos",
+    "progressiva",
+    "kit 5 litros"
+  ],
+  "publico": "salao",
+  "produtos": [
+    "thermo-plex",
+    "extreme-liss"
+  ],
+  "corpo": "Muita cabeleireira define o preço da progressiva olhando a concorrência. O problema é que o salão do lado não paga a sua conta de luz nem gasta o seu tempo. Para cobrar com segurança, o ponto de partida é saber quanto custa cada aplicação.\n\n## O que entra no custo de um serviço\n\nServiço não é só produto. Além do que sai do frasco, entram o tempo de quem atende e a parte das despesas do salão que cabe a cada cliente. Na progressiva, isso vira quatro blocos:\n\n1. **Produto:** shampoo e gloss do kit, máscara de finalização e protetor.\n2. **Descartáveis:** luvas, papel, toalhas lavadas.\n3. **Tempo da profissional:** a progressiva é longa. Pelo modo de uso dos kits Seven Gold, só as pausas somam 10 minutos de shampoo, 30 a 40 de gloss e 5 de resfriamento, fora secagem, prancha e enxágue.\n4. **Custos fixos do salão divididos pelos atendimentos:** aluguel, energia (secador e prancha pesam), água, sistema e impostos.\n\n## A conta do produto, passo a passo\n\nA fórmula é simples:\n\n> Custo de produto por cliente = preço do kit ÷ número de aplicações que você realmente tira dele.\n\nCom os números do kit Seven Gold de 1 litro: ele custa **R$ 120**, e a ficha informa rendimento médio de **cerca de 15 aplicações**. Isso dá aproximadamente **R$ 8 de shampoo e gloss por cliente**, na média.\n\nO \"na média\" é importante. A própria ficha avisa que o rendimento varia com o comprimento e o volume do cabelo. Por isso, o mais seguro é medir:\n\n1. Anote o volume do frasco antes de cada atendimento.\n2. Registre o comprimento e o volume do cabelo da cliente (curto, médio, longo; fino ou volumoso).\n3. Depois de algumas semanas, você terá o consumo real por tipo de cabelo e poderá ter uma tabela de preço por comprimento.\n\n## E o kit de 5 litros?\n\nO kit de 5 litros custa **R$ 450** e foi pensado para salões com agenda cheia de progressiva. Como o rendimento depende do quanto você usa por cliente, faça a mesma medição do kit de 1 litro e divida o preço pelo número de aplicações que você tirou. Se quiser uma estimativa antes de comprar, peça pelo WhatsApp da Seven Gold.\n\n## Do custo ao preço\n\nCom o custo em mãos, o caminho que o Sebrae ensina é o **markup**: um índice aplicado sobre o custo que leva em conta os custos fixos, os custos variáveis (como taxa de cartão e comissão) e o lucro desejado, em percentual. O preço de venda é o custo multiplicado por esse índice ([Comunidade Sebrae](https://sebraepr.com.br/comunidade/artigo/preco-de-venda-como-calcular)). Só depois disso faz sentido olhar a concorrência, para posicionar o serviço.\n\n## Três erros comuns\n\n- **Esquecer o tempo:** um serviço que ocupa a cadeira por horas precisa pagar essas horas.\n- **Usar o mesmo preço para todo comprimento:** cabelo longo e volumoso consome bem mais produto.\n- **Não contar a finalização:** máscara e protetor também saem do estoque. A máscara indicada nas fichas é a Result Protect; veja o motivo em [máscara cicatrizante: para que serve](/blog/mascara-cicatrizante-pos-quimica-para-que-serve/).\n\nAntes de comprar, confira se o kit combina com o perfil das suas clientes em [Thermo-Plex ou Extreme Liss](/blog/thermo-plex-ou-extreme-liss-qual-escolher/). E para aumentar o faturamento sem aumentar o número de horários, veja [revenda de produtos no salão](/blog/revenda-de-produtos-no-salao-home-care/).\n",
+  "perguntas": [
+    {
+      "pergunta": "Quantas aplicações rende um kit de progressiva de 1 litro?",
+      "resposta": "A ficha do kit Seven Gold de 1 litro informa rendimento médio de cerca de 15 aplicações, variando com o comprimento e o volume do cabelo."
+    },
+    {
+      "pergunta": "Quanto custa o produto por cliente na progressiva?",
+      "resposta": "Com o kit Seven Gold de 1 litro (R$ 120) e rendimento médio de 15 aplicações, o shampoo e o gloss saem por cerca de R$ 8 por cliente. Meça o seu consumo real para ter o número exato."
+    },
+    {
+      "pergunta": "Como definir o preço da progressiva?",
+      "resposta": "Some produto, descartáveis, tempo da profissional e custos fixos divididos pelos atendimentos. Sobre esse custo, aplique um markup, índice que considera custos fixos, variáveis e o lucro desejado, como ensina o Sebrae. Depois compare com a concorrência."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Preço de venda: como calcular",
+      "veiculo": "Comunidade Sebrae (Sebrae/PR)",
+      "data": "25 jan. 2021",
+      "url": "https://sebraepr.com.br/comunidade/artigo/preco-de-venda-como-calcular"
+    }
+  ],
+  "publicado": "2026-12-14",
+  "atualizado": "2026-12-14",
+  "origem": "lote-inicial"
+}

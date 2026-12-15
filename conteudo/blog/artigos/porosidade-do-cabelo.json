@@ -1,0 +1,58 @@
+{
+  "slug": "porosidade-do-cabelo",
+  "publicado": "2027-01-02",
+  "atualizado": "2027-01-02",
+  "hora": "07:00",
+  "titulo": "Porosidade do cabelo: o que é e como ela muda os cuidados",
+  "tituloSeo": "Porosidade do cabelo: o que é e como cuidar",
+  "descricao": "O que é porosidade capilar, por que química e calor deixam o fio mais poroso e como ajustar a rotina de cuidados para um cabelo que perde água fácil.",
+  "resumo": "Fio poroso absorve e perde água com facilidade, e química aumenta a porosidade. Entenda o que a ciência diz e como ajustar seus cuidados.",
+  "categoria": "tratamentos",
+  "capa": "cliente",
+  "palavraChave": "porosidade capilar",
+  "tags": [
+    "porosidade",
+    "fio danificado",
+    "química"
+  ],
+  "publico": "ambos",
+  "produtos": [
+    "h2-seven",
+    "result-protect"
+  ],
+  "corpo": "Porosidade capilar é a facilidade com que o fio absorve e perde água e produtos. Todo cabelo é poroso, mas o fio danificado é muito mais. Descoloração, alisamentos e calor abrem caminho na estrutura do fio, que passa a perder água com facilidade e a ficar seco, áspero e mais sujeito a quebrar.\n\n## O que deixa o fio mais poroso\n\nUma revisão sobre cosméticos capilares publicada no International Journal of Trichology resume: o cabelo é poroso, e o cabelo danificado é intensamente poroso. O texto cita que o cabelo descolorido e quimicamente tratado é mais poroso que o virgem ([Gavazzoni Dias, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/)).\n\nUm estudo de laboratório publicado no Journal of Applied Crystallography mediu esse efeito. As mechas que foram descoloridas e depois alisadas com uma formulação ácida e prancha tiveram porosidade total três vezes maior que as mechas virgens ([Lima e colaboradores, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10405601/)). Detalhamos o estudo em [progressiva em cabelo com luzes](/blog/progressiva-em-cabelo-com-luzes/).\n\n## E o teste do copo d'água?\n\nO teste caseiro de colocar um fio num copo d'água e ver se ele afunda é popular, mas não é o que os pesquisadores usam. Nos estudos que consultamos, a porosidade é medida com equipamentos de laboratório. Por isso, trate o resultado do copo com cautela. Para o dia a dia, os sinais do próprio cabelo dizem mais:\n\n- seca muito rápido depois de lavar;\n- absorve o produto e logo parece seco de novo;\n- fica áspero, opaco e com frizz;\n- embaraça com facilidade;\n- tem histórico de descoloração, alisamento ou muito calor.\n\n## Por que isso muda os cuidados\n\nO mesmo estudo do International Journal of Trichology descreve que o cabelo descolorido e quimicamente tratado tem mais afinidade com os ingredientes condicionantes. Ou seja, o fio poroso precisa de mais cuidado e também responde melhor a ele.\n\n## Rotina para cabelo poroso\n\n1. **Condicionador em toda lavagem.** Veja [condicionador: para que serve](/blog/condicionador-para-que-serve/).\n2. **Hidratação regular**, para repor água. A diferença entre os tratamentos está em [hidratação, nutrição e reconstrução](/blog/hidratacao-nutricao-e-reconstrucao-qual-a-diferenca/).\n3. **Menos calor e sempre com protetor.**\n4. **Intervalo entre químicas**, para não somar dano.\n5. **Shampoo suave**, só no couro cabeludo.\n\n## No salão, depois da química\n\nDepois de uma progressiva, as fichas da Seven Gold recomendam enluvar a Máscara Cicatrizante Result Protect, com ácido hialurônico e manteiga de karité, no enxágue. Ela faz parte do pós-química no salão.\n\nPara casa, a Hidratação Intensiva H2 Seven, com extrato de algas, é aplicada nos cabelos lavados com massagem de 3 minutos; para mais efeito, touca térmica por 15 minutos. Dúvidas? [Fale com a gente pelo WhatsApp](/#duvidas).\n",
+  "perguntas": [
+    {
+      "pergunta": "O que é cabelo poroso?",
+      "resposta": "É o fio que absorve e perde água com facilidade. Todo cabelo tem alguma porosidade, mas química, calor e desgaste aumentam muito, e o fio fica seco, áspero e mais frágil."
+    },
+    {
+      "pergunta": "O teste do copo d'água mostra a porosidade?",
+      "resposta": "Ele é popular, mas não é o método usado nos estudos, que medem a porosidade com equipamentos de laboratório. Os sinais do cabelo e o histórico de química dizem mais."
+    },
+    {
+      "pergunta": "Progressiva aumenta a porosidade?",
+      "resposta": "Pode aumentar, especialmente em cabelo descolorido. Um estudo de laboratório encontrou porosidade três vezes maior em mechas descoloridas e depois alisadas com formulação ácida, em comparação com mechas virgens."
+    },
+    {
+      "pergunta": "Cabelo poroso tem volta?",
+      "resposta": "A parte danificada não volta a ser como o fio virgem, mas cuidados regulares deixam o cabelo mais macio, brilhante e resistente. O cabelo novo que cresce pode ser protegido desde o início."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Hair Cosmetics: An Overview (M. F. R. Gavazzoni Dias)",
+      "veiculo": "International Journal of Trichology, v. 7, n. 1",
+      "data": "2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+    },
+    {
+      "titulo": "Alterations promoted by acid straightening and/or bleaching in hair microstructures (Lima e colaboradores)",
+      "veiculo": "Journal of Applied Crystallography, v. 56",
+      "data": "2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10405601/"
+    }
+  ],
+  "origem": "lote-agendado",
+  "pauta": "p003"
+}

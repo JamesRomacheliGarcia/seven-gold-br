@@ -1,0 +1,55 @@
+{
+  "slug": "mei-cabeleireira",
+  "publicado": "2027-01-05",
+  "atualizado": "2027-01-05",
+  "hora": "07:00",
+  "titulo": "MEI para cabeleireira: limite de faturamento e o que saber antes de formalizar",
+  "tituloSeo": "MEI cabeleireira: limite e o que saber",
+  "descricao": "MEI cabeleireira: qual o limite de faturamento, o que acontece se passar do teto e como o MEI se encaixa na parceria com salões. Veja as regras atuais.",
+  "resumo": "O MEI é o caminho mais simples para a cabeleireira formalizar o trabalho. Veja o limite de faturamento em vigor, o que acontece se passar e a ligação com o salão-parceiro.",
+  "categoria": "para-saloes",
+  "capa": "salao",
+  "palavraChave": "mei cabeleireira",
+  "tags": [
+    "MEI",
+    "formalização",
+    "gestão do salão"
+  ],
+  "publico": "salao",
+  "produtos": [],
+  "corpo": "A cabeleireira que trabalha por conta própria pode se formalizar como Microempreendedor Individual (MEI), desde que fature até o limite anual em vigor. Segundo a página oficial do Governo Federal, o limite de faturamento do MEI é de R$ 81 mil por ano ([gov.br](https://www.gov.br/memp/pt-br/teto-do-mei)). Antes de abrir, confira no Portal do Empreendedor se a sua ocupação está na lista de atividades permitidas.\n\nAs informações abaixo valem para dezembro de 2026, conforme a página do governo atualizada em setembro de 2026. Regras de MEI mudam; confira sempre a fonte oficial.\n\n## O limite de faturamento\n\n- **R$ 81 mil por ano**, para quem fica o ano todo como MEI.\n- **R$ 6.750 por mês de atividade**, proporcional, para quem abre o MEI no meio do ano.\n\nA mesma página informa que o Projeto de Lei Complementar nº 186/2026, em tramitação no Congresso, propõe aumentar o limite para R$ 110 mil em 2027 e R$ 140 mil em 2028. Segundo o governo, esses valores ainda não estão em vigor, e enquanto a lei não mudar vale o limite de R$ 81 mil.\n\n## E se passar do limite?\n\nA página do governo explica dois cenários:\n\n- **Até 20% acima do teto (até R$ 97.200):** a MEI deve recolher um DAS complementar sobre o valor que passou.\n- **Mais de 20% acima:** o desenquadramento é retroativo ao início do ano, ou à abertura da empresa.\n\nPor isso vale acompanhar o faturamento mês a mês, e não só no fim do ano.\n\n## MEI e salão-parceiro\n\nA Lei do Salão Parceiro, a Lei nº 13.352/2016, diz que o profissional-parceiro pode ser qualificado, perante as autoridades fazendárias, como pequeno empresário, microempresário ou microempreendedor individual ([Lei 13.352/2016](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm)). A lei também exige que o profissional mantenha a inscrição regular. Explicamos a parceria em [Lei do Salão Parceiro](/blog/lei-do-salao-parceiro/).\n\nNo modelo de parceria, o salão retém a cota-parte dele e repassa o restante à profissional. Quem conta para o limite do MEI é o valor que a profissional fatura. Para saber como isso se aplica ao seu caso, converse com um contador.\n\n## O que organizar antes de formalizar\n\n1. **Estime o faturamento anual**, com folga, para ver se cabe no limite.\n2. **Separe a conta pessoal da conta do negócio.**\n3. **Calcule seus custos**, inclusive produtos. Veja [quanto custa cada aplicação de progressiva no salão](/blog/custo-por-aplicacao-de-progressiva-no-salao/).\n4. **Defina seu preço** com base nos custos e na margem. Veja [como calcular a comissão no salão](/blog/comissao-no-salao-de-beleza/), que explica a margem de contribuição.\n5. **Guarde as notas e os comprovantes** de compra e de serviço.\n\n## Comprando produtos como profissional\n\nCom o negócio formalizado, fica mais fácil organizar compras e custos. A Seven Gold vende para salões e profissionais com envio para todo o Brasil e frete grátis, com pagamento por cartão, Pix ou boleto. Para conhecer a linha profissional, veja os [produtos](/#produtos) ou [fale com a gente pelo WhatsApp](/#duvidas).\n\n> Este conteúdo é informativo e não substitui orientação contábil.\n",
+  "perguntas": [
+    {
+      "pergunta": "Qual o limite de faturamento do MEI?",
+      "resposta": "Segundo a página do Governo Federal, atualizada em setembro de 2026, o limite é de R$ 81 mil por ano, ou R$ 6.750 por mês de atividade para quem abre no meio do ano. Confira sempre a fonte oficial."
+    },
+    {
+      "pergunta": "O limite do MEI vai aumentar?",
+      "resposta": "Há um projeto de lei complementar, o PLP nº 186/2026, que propõe R$ 110 mil em 2027 e R$ 140 mil em 2028. Segundo o governo, esses valores ainda não estão em vigor."
+    },
+    {
+      "pergunta": "O que acontece se a MEI passar do limite?",
+      "resposta": "Até 20% acima do teto, deve recolher um DAS complementar sobre o excesso. Acima de 20%, o desenquadramento é retroativo ao início do ano, segundo a página do governo."
+    },
+    {
+      "pergunta": "Profissional-parceira pode ser MEI?",
+      "resposta": "Pode. A Lei nº 13.352/2016 permite que o profissional-parceiro seja qualificado como microempreendedor individual, pequeno empresário ou microempresário."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Teto do MEI",
+      "veiculo": "Governo Federal (gov.br)",
+      "data": "modificado em 16 set. 2026",
+      "url": "https://www.gov.br/memp/pt-br/teto-do-mei"
+    },
+    {
+      "titulo": "Lei nº 13.352, de 27 de outubro de 2016 (Lei do Salão Parceiro)",
+      "veiculo": "Presidência da República (Planalto)",
+      "data": "2016",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm"
+    }
+  ],
+  "origem": "lote-agendado",
+  "pauta": "p040"
+}

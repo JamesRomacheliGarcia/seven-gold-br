@@ -72,6 +72,8 @@ export function validarArtigo(a, { site, catalogo, artigos = [], modo = "build" 
   for (const { url } of linksDoMarkdown(corpo)) {
     if (url.startsWith("/")) {
       if (!permitidos.has(url)) erros.push(`link interno quebrado: ${url}`);
+      const alvo = outros.find((b) => url === `/blog/${b.slug}/`);
+      if (alvo && alvo.publicado > a.publicado) erros.push(`link para artigo que só sai em ${alvo.publicado}: ${url}`);
       if (url.startsWith("/blog/") && !url.startsWith("/blog/categoria/") && url !== "/blog/" && url !== `/blog/${a.slug}/`) internosParaArtigos++;
     } else if (/^https:\/\//.test(url)) {
       if (!fontesUrls.has(normalizarUrl(url))) erros.push(`link externo que não está nas fontes: ${url}`);

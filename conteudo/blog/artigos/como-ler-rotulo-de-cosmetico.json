@@ -1,0 +1,61 @@
+{
+  "slug": "como-ler-rotulo-de-cosmetico",
+  "publicado": "2027-01-06",
+  "atualizado": "2027-01-06",
+  "hora": "07:00",
+  "titulo": "Como ler o rótulo de um cosmético capilar e conferir se ele é regular",
+  "tituloSeo": "Como ler o rótulo de um cosmético capilar",
+  "descricao": "Como ler o rótulo de cosmético: onde achar o número da Anvisa, como consultar se o produto é regular, o que olhar nos ingredientes e nas advertências.",
+  "resumo": "O rótulo diz muito: número de processo na Anvisa, ingredientes, modo de uso e advertências. Veja o que olhar e como conferir se o produto é regular.",
+  "categoria": "ingredientes",
+  "capa": "aplicacao",
+  "palavraChave": "como ler rótulo de cosmético",
+  "tags": [
+    "rótulo",
+    "Anvisa",
+    "segurança"
+  ],
+  "publico": "ambos",
+  "produtos": [],
+  "corpo": "Para ler o rótulo de um cosmético capilar, comece pelo número de processo na Anvisa, que começa com 25351, e confira se o produto está regular no site da agência. Depois, leia o modo de uso, as advertências e a lista de ingredientes. Essas informações dizem para que o produto serve, como usar com segurança e quem não deve usar.\n\n## 1. O número da Anvisa\n\nA Anvisa recomenda identificar no rótulo o número do processo do produto na agência. Segundo o informe de cosmetovigilância da Anvisa, esse número começa com \"25351\" e segue o modelo 25351.XXXXXX/20XX-YY ([Anvisa, 2024](https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/informes-de-seguranca/informe-de-seguranca-ggmon-no-01-2024-cosmetovigilancia)).\n\nCom o número em mãos, dá para consultar o produto no site da Anvisa. O passo a passo da consulta está em [formol na progressiva: o que diz a Anvisa](/blog/formol-na-progressiva-o-que-diz-a-anvisa/). A Anvisa também orienta consultar a situação do produto no portal de consultas ([Anvisa, 2023](https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2023/saiba-como-consultar-um-produto-de-higiene-pessoal-perfume-ou-cosmetico)).\n\n## 2. Modo de uso e advertências\n\nÉ aqui que estão as regras de segurança: tempo de pausa, uso de luvas, teste de mecha, quem não deve usar. Para alisantes, a Anvisa orienta ler atentamente o rótulo e seguir as orientações do fabricante ([Anvisa](https://www.gov.br/anvisa/pt-br/comunicacao/campanhas/estetica/produtos-alisantes-e-ondulantes-para-cabelo)).\n\nNas progressivas Seven Gold, por exemplo, a ficha traz: uso profissional, teste de mecha e de toque, luvas, não aplicar em couro cabeludo irritado ou ferido, não recomendado para gestantes, lactantes e crianças, e nada de coloração 15 dias antes e depois.\n\n## 3. Lista de ingredientes\n\nOs ingredientes aparecem com nomes padronizados, muitas vezes em inglês ou latim. Alguns exemplos que ajudam a ler:\n\n- **Dimethicone, amodimethicone, cyclomethicone:** silicones. Veja [silicone no cabelo faz mal?](/blog/silicone-no-cabelo-faz-mal/).\n- **Argania spinosa kernel oil:** óleo de argan.\n- **Panthenol:** pantenol.\n- **Sodium hyaluronate:** sal do ácido hialurônico.\n\nSobre esses ativos, veja [óleo de argan, ácido hialurônico, karité e pantenol](/blog/oleo-de-argan-acido-hialuronico-karite-e-pantenol/).\n\n## 4. Validade, lote e conservação\n\nConfira a validade e o lote. O informe da Anvisa orienta descartar produtos vencidos ou que você não use mais e armazenar em local arejado e seco, longe de temperaturas extremas e da luz solar direta.\n\n## 5. Teste antes de usar\n\nO mesmo informe recomenda fazer um teste de alergia antes de usar um cosmético novo e observar por 24 horas se aparece alguma reação. Use o produto só para o fim a que ele se destina.\n\n## Se houver reação\n\nSe aparecer vermelhidão, coceira, queimação, ardência ou descamação, a Anvisa orienta interromper o uso imediatamente. O consumidor pode relatar o caso à Anvisa pelos canais indicados no informe, e a agência também atende pelo telefone 0800 642 9782.\n\n## Checklist rápido\n\n1. Número da Anvisa no rótulo.\n2. Produto regular na consulta da Anvisa.\n3. Modo de uso e advertências lidos.\n4. Validade em dia.\n5. Teste antes do primeiro uso.\n",
+  "perguntas": [
+    {
+      "pergunta": "Como saber se um cosmético é regularizado na Anvisa?",
+      "resposta": "Procure no rótulo o número de processo da Anvisa, que começa com 25351, e consulte o produto no site da agência. A Anvisa orienta usar esse número para a consulta."
+    },
+    {
+      "pergunta": "Os ingredientes do rótulo vêm em inglês?",
+      "resposta": "Muitos aparecem com nomes padronizados em inglês ou latim, como dimethicone ou panthenol. Isso facilita identificar o mesmo ingrediente em qualquer marca."
+    },
+    {
+      "pergunta": "Preciso fazer teste de alergia com cosmético novo?",
+      "resposta": "A Anvisa recomenda fazer um teste de alergia antes de usar um cosmético novo e observar por 24 horas se aparece alguma reação."
+    },
+    {
+      "pergunta": "O que fazer se tiver reação a um cosmético?",
+      "resposta": "Interrompa o uso imediatamente e, se necessário, procure um médico. Você pode relatar o caso à Anvisa pelos canais do informe de cosmetovigilância ou pelo telefone 0800 642 9782."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Informe de Segurança GGMON nº 01/2024 (Cosmetovigilância)",
+      "veiculo": "Anvisa",
+      "data": "21 jun. 2024",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/informes-de-seguranca/informe-de-seguranca-ggmon-no-01-2024-cosmetovigilancia"
+    },
+    {
+      "titulo": "Saiba como consultar um produto de higiene pessoal, perfume ou cosmético",
+      "veiculo": "Anvisa",
+      "data": "3 fev. 2023",
+      "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2023/saiba-como-consultar-um-produto-de-higiene-pessoal-perfume-ou-cosmetico"
+    },
+    {
+      "titulo": "Produtos alisantes e ondulantes para cabelo",
+      "veiculo": "Anvisa (campanha Estética com segurança)",
+      "data": "modificado em 27 abr. 2026",
+      "url": "https://www.gov.br/anvisa/pt-br/comunicacao/campanhas/estetica/produtos-alisantes-e-ondulantes-para-cabelo"
+    }
+  ],
+  "origem": "lote-agendado",
+  "pauta": "p024"
+}

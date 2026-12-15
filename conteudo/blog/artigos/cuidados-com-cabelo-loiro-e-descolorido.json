@@ -1,0 +1,62 @@
+{
+  "slug": "cuidados-com-cabelo-loiro-e-descolorido",
+  "publicado": "2026-12-27",
+  "atualizado": "2026-12-27",
+  "hora": "07:00",
+  "titulo": "Cabelo loiro e descolorido: cuidados para manter o fio forte",
+  "tituloSeo": "Cabelo loiro e descolorido: cuidados no dia a dia",
+  "descricao": "Cuidados com cabelo loiro e descolorido: por que o fio fica mais poroso, como proteger do sol e do cloro e como espaçar as químicas sem perder a cor.",
+  "resumo": "Clarear o cabelo deixa o fio mais poroso e sensível ao sol e ao cloro. Veja como proteger, tratar e espaçar os retoques para manter o loiro bonito.",
+  "categoria": "tratamentos",
+  "capa": "cliente",
+  "palavraChave": "cuidados cabelo loiro descolorido",
+  "tags": [
+    "loiro",
+    "descoloração",
+    "porosidade"
+  ],
+  "publico": "ambos",
+  "produtos": [
+    "b-toox",
+    "h2-seven"
+  ],
+  "corpo": "Cabelo loiro e descolorido precisa de três cuidados principais: proteção contra o sol e o cloro, tratamento para repor o que a descoloração tira e intervalo entre as químicas. A descoloração deixa o fio mais poroso, e fio poroso perde água e quebra com mais facilidade.\n\n## Por que o loiro pede mais cuidado\n\nPara clarear, a química abre caminho até o interior do fio. Uma revisão sobre cosméticos capilares publicada no International Journal of Trichology descreve que o cabelo descolorido e quimicamente tratado é mais poroso que o virgem e tem mais afinidade com ingredientes condicionantes ([Gavazzoni Dias, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/)). Em outras palavras: ele sofre mais e também responde melhor aos tratamentos.\n\nA Academia Americana de Dermatologia (AAD) explica que clarear mais de três tons exige volumes maiores de água oxigenada, o que causa mais dano. Por isso a orientação é escolher uma cor até três tons do natural e lembrar que escurecer costuma agredir menos que clarear ([AAD](https://www.aad.org/public/everyday-care/hair-scalp-care/hair/coloring-perming-tips)).\n\n## Sol e cloro\n\nSegundo a AAD, o sol pode deixar o cabelo fraco, seco, áspero, desbotado e quebradiço, especialmente se ele foi tingido ou descolorido. O cabelo loiro também fica mais sensível ao cloro, que pode deixá-lo esverdeado. Os cuidados de verão estão em [cabelo no verão: sol e piscina](/blog/cabelo-no-verao-sol-e-piscina/).\n\n## Rotina para o loiro\n\n1. **Shampoo no couro cabeludo e condicionador em toda lavagem.**\n2. **Hidratação regular** no comprimento.\n3. **Protetor térmico** antes de secador e prancha, com temperatura baixa ou média.\n4. **Chapéu no sol** e touca na piscina.\n5. **Desembarace com pente de dentes largos**, sem puxar.\n\n## Intervalo entre químicas\n\nA AAD recomenda fazer um serviço químico por vez. Se precisar de mais de um, o alisamento ou a permanente vêm primeiro, duas semanas antes da cor. E sugere espaçar os retoques para cada 8 a 10 semanas ou mais. As progressivas Seven Gold pedem 15 dias sem coloração antes e depois. Veja [progressiva e coloração: intervalo e teste de mecha](/blog/progressiva-e-coloracao-intervalo-e-teste-de-mecha/).\n\n## Tratamentos de salão\n\nPara o fio danificado, as máscaras de reposição de massa ajudam. O B-Toox da Seven Gold, com óleo de argan, queratina e proteínas, é indicado pela ficha para cabelos danificados e com frizz, e a ficha cita os cabelos loiros. É de uso profissional. Explicamos o produto em [B-Toox capilar: o que é e como aplicar](/blog/b-toox-capilar-o-que-e-e-como-aplicar/).\n\nPara casa, a Hidratação Intensiva H2 Seven, com extrato de algas, tem modo de uso simples: massagear por 3 minutos e enxaguar, ou touca térmica por 15 minutos para mais efeito. Dúvidas? [Fale com a gente pelo WhatsApp](/#duvidas).\n",
+  "perguntas": [
+    {
+      "pergunta": "Por que o cabelo descolorido fica mais seco?",
+      "resposta": "Porque a descoloração deixa o fio mais poroso. Uma revisão publicada no International Journal of Trichology descreve o cabelo descolorido como mais poroso que o virgem, e fio poroso perde água com mais facilidade."
+    },
+    {
+      "pergunta": "Quantos tons posso clarear de uma vez?",
+      "resposta": "A Academia Americana de Dermatologia recomenda escolher uma cor até três tons do natural, porque clarear mais exige volumes maiores de água oxigenada, que causam mais dano."
+    },
+    {
+      "pergunta": "O cloro deixa o cabelo loiro verde?",
+      "resposta": "Pode deixar. A Academia Americana de Dermatologia cita o tom esverdeado em cabelos loiros expostos ao cloro. Touca, enxágue logo após nadar e shampoo próprio ajudam."
+    },
+    {
+      "pergunta": "De quanto em quanto tempo retocar o loiro?",
+      "resposta": "A Academia Americana de Dermatologia sugere espaçar os retoques para cada 8 a 10 semanas ou mais. Converse com seu cabeleireiro sobre o seu caso."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Hair Cosmetics: An Overview (M. F. R. Gavazzoni Dias)",
+      "veiculo": "International Journal of Trichology, v. 7, n. 1",
+      "data": "2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+    },
+    {
+      "titulo": "Coloring and perming tips for healthier-looking hair",
+      "veiculo": "American Academy of Dermatology (AAD)",
+      "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/coloring-perming-tips"
+    },
+    {
+      "titulo": "10 hair care habits that can damage your hair",
+      "veiculo": "American Academy of Dermatology (AAD)",
+      "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/habits-that-damage-hair"
+    }
+  ],
+  "origem": "lote-agendado",
+  "pauta": "p011"
+}

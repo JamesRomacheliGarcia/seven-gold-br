@@ -1,5 +1,5 @@
 {
-  "_como_funciona": "Fila de assuntos da automação. Ela pega o primeiro 'pendente' que não se parece com nenhum artigo publicado, escreve, publica e marca como 'publicada'. Para sugerir um assunto, acrescente um item com status 'pendente'. Para pular um, mude o status para 'descartada'. Quando a fila acaba, a automação propõe novos assuntos sozinha.",
+  "_como_funciona": "Fila de assuntos do blog. 'agendada' = já existe artigo pronto com data marcada (conteudo/blog/artigos); 'pendente' = assunto livre para o próximo lote; 'descartada' = não usar. Para sugerir um assunto, acrescente um item com status 'pendente'. A automação diária só publica artigos prontos; o modo opcional com IA (pago) também usa os itens 'pendente'.",
   "pautas": [
     {
       "id": "p001",
@@ -11,7 +11,9 @@
         "reparacao-maxima"
       ],
       "angulo": "Explicar a causa (desgaste da cutícula, calor, atrito), deixar claro que só o corte remove e o que os produtos fazem.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "pontas-duplas-o-que-resolve",
+      "publicadaEm": "2026-12-15"
     },
     {
       "id": "p002",
@@ -24,7 +26,9 @@
         "reparacao-maxima"
       ],
       "angulo": "Umidade do ar, atrito, porosidade, carga elétrica do fio; rotina prática.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "frizz-causas-e-como-controlar",
+      "publicadaEm": "2027-01-01"
     },
     {
       "id": "p003",
@@ -37,7 +41,9 @@
         "result-protect"
       ],
       "angulo": "Explicar porosidade com base em fontes científicas, sem testes caseiros sem respaldo.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "porosidade-do-cabelo",
+      "publicadaEm": "2027-01-02"
     },
     {
       "id": "p004",
@@ -49,7 +55,9 @@
         "b-toox"
       ],
       "angulo": "Diferenciar queda (raiz, procurar dermatologista) de quebra (haste, química e calor).",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "queda-ou-quebra-de-cabelo-como-diferenciar",
+      "publicadaEm": "2026-12-18"
     },
     {
       "id": "p005",
@@ -59,7 +67,9 @@
       "publico": "casa",
       "produtos": [],
       "angulo": "Orientação baseada em sociedades médicas; nunca prometer tratamento de queda com cosmético.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "queda-de-cabelo-quando-procurar-dermatologista",
+      "publicadaEm": "2026-12-19"
     },
     {
       "id": "p006",
@@ -71,7 +81,9 @@
         "shampoo-condicionador"
       ],
       "angulo": "Passo a passo, quantidade, couro cabeludo vs comprimento.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "como-lavar-o-cabelo-corretamente",
+      "publicadaEm": "2026-12-16"
     },
     {
       "id": "p007",
@@ -83,7 +95,9 @@
         "shampoo-condicionador"
       ],
       "angulo": "Oleosidade, tipo de fio, química recente; sem regra única.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "de-quanto-em-quanto-tempo-lavar-o-cabelo",
+      "publicadaEm": "2026-12-17"
     },
     {
       "id": "p008",
@@ -95,7 +109,9 @@
         "shampoo-condicionador"
       ],
       "angulo": "Carga elétrica, atrito, cutícula, com fonte científica.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "condicionador-para-que-serve",
+      "publicadaEm": "2026-12-20"
     },
     {
       "id": "p009",
@@ -133,7 +149,9 @@
         "h2-seven"
       ],
       "angulo": "Porosidade, calor, intervalo entre químicas; B-Toox indicado para loiros na ficha.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "cuidados-com-cabelo-loiro-e-descolorido",
+      "publicadaEm": "2026-12-27"
     },
     {
       "id": "p012",
@@ -146,7 +164,9 @@
         "h2-seven"
       ],
       "angulo": "Radiação UV e cloro no fio com fonte; cuidados práticos.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "cabelo-no-verao-sol-e-piscina",
+      "publicadaEm": "2026-12-24"
     },
     {
       "id": "p013",
@@ -170,7 +190,9 @@
         "reparacao-maxima"
       ],
       "angulo": "Distância, movimento, temperatura, protetor, com fonte científica.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "como-usar-secador-sem-danificar-o-cabelo",
+      "publicadaEm": "2026-12-22"
     },
     {
       "id": "p015",
@@ -182,7 +204,9 @@
         "reparacao-maxima"
       ],
       "angulo": "Dano térmico com fontes; não inventar temperatura ideal sem fonte.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "como-usar-prancha-sem-danificar-o-cabelo",
+      "publicadaEm": "2027-01-10"
     },
     {
       "id": "p016",
@@ -194,7 +218,9 @@
         "thermo-plex"
       ],
       "angulo": "Curvaturas 2A a 3C, Thermo-Plex, teste de mecha, expectativa realista.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "progressiva-em-cabelo-cacheado",
+      "publicadaEm": "2026-12-21"
     },
     {
       "id": "p017",
@@ -206,7 +232,9 @@
         "extreme-liss"
       ],
       "angulo": "Curvaturas 4A a 4C, Extreme Liss, base ácida, cuidados.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "progressiva-em-cabelo-crespo",
+      "publicadaEm": "2026-12-25"
     },
     {
       "id": "p018",
@@ -232,7 +260,9 @@
         "extreme-liss"
       ],
       "angulo": "Intervalo mínimo de 60 dias da ficha, sobreposição de química, avaliação profissional.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "retoque-de-raiz-da-progressiva",
+      "publicadaEm": "2026-12-29"
     },
     {
       "id": "p020",
@@ -245,7 +275,9 @@
         "extreme-liss"
       ],
       "angulo": "Limpeza insuficiente, tempo de pausa, mechas grossas, prancha; seguir o rótulo.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "progressiva-nao-pegou-causas",
+      "publicadaEm": "2026-12-31"
     },
     {
       "id": "p021",
@@ -255,7 +287,9 @@
       "publico": "ambos",
       "produtos": [],
       "angulo": "Alertas da Anvisa, sinais de irregularidade, o que fazer.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "sinais-de-alerta-na-progressiva",
+      "publicadaEm": "2027-01-08"
     },
     {
       "id": "p022",
@@ -285,7 +319,9 @@
       "publico": "ambos",
       "produtos": [],
       "angulo": "Lista de ingredientes INCI, ordem, advertências, registro e notificação com fonte da Anvisa.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "como-ler-rotulo-de-cosmetico",
+      "publicadaEm": "2027-01-06"
     },
     {
       "id": "p025",
@@ -322,7 +358,9 @@
         "reparacao-maxima"
       ],
       "angulo": "Dimeticona, filme protetor, acúmulo e limpeza, com fontes.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "silicone-no-cabelo-faz-mal",
+      "publicadaEm": "2026-12-26"
     },
     {
       "id": "p028",
@@ -370,7 +408,9 @@
         "shampoo-condicionador"
       ],
       "angulo": "Tensoativos aniônicos, carga elétrica e frizz, com fonte científica.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "shampoo-resseca-o-cabelo-tensoativos",
+      "publicadaEm": "2026-12-30"
     },
     {
       "id": "p032",
@@ -382,7 +422,9 @@
         "shampoo-condicionador"
       ],
       "angulo": "pH e carga do fio com fonte; sem números sem fonte.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "ph-do-shampoo-por-que-importa",
+      "publicadaEm": "2026-12-23"
     },
     {
       "id": "p033",
@@ -405,7 +447,9 @@
       "publico": "salao",
       "produtos": [],
       "angulo": "Orientações de rótulo (evitar sol e calor), validade, fontes sanitárias.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "como-armazenar-cosmeticos-no-salao",
+      "publicadaEm": "2027-01-07"
     },
     {
       "id": "p035",
@@ -415,7 +459,9 @@
       "publico": "salao",
       "produtos": [],
       "angulo": "Histórico de química, alergias, gestação, couro cabeludo; fontes sanitárias.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "ficha-de-anamnese-capilar",
+      "publicadaEm": "2027-01-12"
     },
     {
       "id": "p036",
@@ -435,7 +481,9 @@
       "publico": "salao",
       "produtos": [],
       "angulo": "Direito de imagem e LGPD com fontes oficiais.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "foto-antes-e-depois-no-salao-autorizacao",
+      "publicadaEm": "2027-01-09"
     },
     {
       "id": "p038",
@@ -455,7 +503,9 @@
       "publico": "salao",
       "produtos": [],
       "angulo": "Fontes do Sebrae; sem números inventados.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "comissao-no-salao-de-beleza",
+      "publicadaEm": "2027-01-04"
     },
     {
       "id": "p040",
@@ -465,7 +515,9 @@
       "publico": "salao",
       "produtos": [],
       "angulo": "Regras oficiais do Portal do Empreendedor; conferir atividades permitidas.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "mei-cabeleireira",
+      "publicadaEm": "2027-01-05"
     },
     {
       "id": "p041",
@@ -475,7 +527,9 @@
       "publico": "salao",
       "produtos": [],
       "angulo": "Lei 13.352/2016 com fonte oficial.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "lei-do-salao-parceiro",
+      "publicadaEm": "2027-01-03"
     },
     {
       "id": "p042",
@@ -489,7 +543,9 @@
         "shampoo-condicionador"
       ],
       "angulo": "Dica do Sebrae de kits de manutenção; produtos certos por serviço.",
-      "status": "pendente"
+      "status": "agendada",
+      "slug": "kit-de-manutencao-pos-quimica",
+      "publicadaEm": "2027-01-11"
     },
     {
       "id": "p043",
@@ -525,6 +581,34 @@
       "produtos": [],
       "angulo": "Como funciona o pedido Seven Gold (WhatsApp, pagamento, envio) e cuidados ao comprar online.",
       "status": "pendente"
+    },
+    {
+      "id": "p046",
+      "tema": "10 hábitos que danificam o cabelo e o que fazer no lugar",
+      "palavraChave": "hábitos que danificam o cabelo",
+      "categoria": "tratamentos",
+      "publico": "casa",
+      "produtos": [
+        "shampoo-condicionador"
+      ],
+      "angulo": "criada no lote agendado",
+      "status": "agendada",
+      "slug": "habitos-que-danificam-o-cabelo",
+      "publicadaEm": "2027-01-13"
+    },
+    {
+      "id": "p011b",
+      "tema": "Progressiva em cabelo com luzes: o que considerar antes de fazer",
+      "palavraChave": "progressiva em cabelo com luzes",
+      "categoria": "escova-progressiva",
+      "publico": "ambos",
+      "produtos": [
+        "thermo-plex"
+      ],
+      "angulo": "criada no lote agendado",
+      "status": "agendada",
+      "slug": "progressiva-em-cabelo-com-luzes",
+      "publicadaEm": "2026-12-28"
     }
   ]
 }

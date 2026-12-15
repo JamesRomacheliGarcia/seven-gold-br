@@ -1,0 +1,51 @@
+{
+  "slug": "ph-do-shampoo-por-que-importa",
+  "publicado": "2026-12-23",
+  "atualizado": "2026-12-23",
+  "hora": "07:00",
+  "titulo": "pH do shampoo: por que ele importa para o frizz e para o fio",
+  "tituloSeo": "pH do shampoo: por que importa para o cabelo",
+  "descricao": "O pH do shampoo afeta o cabelo? Pesquisadores mediram 123 shampoos e explicam por que pH alto aumenta o frizz e o atrito entre os fios. Entenda.",
+  "resumo": "Um estudo mediu o pH de 123 shampoos e encontrou valores de 3,5 a 9,0. Entenda por que o pH mexe com o frizz e o que considerar ao escolher.",
+  "categoria": "ingredientes",
+  "capa": "aplicacao",
+  "palavraChave": "ph do shampoo",
+  "tags": [
+    "pH",
+    "shampoo",
+    "frizz"
+  ],
+  "publico": "ambos",
+  "produtos": [],
+  "corpo": "O pH do shampoo importa porque um shampoo alcalino pode aumentar a carga elétrica negativa na superfície do fio. Com mais carga negativa, os fios se repelem e se atritam mais, o que favorece frizz e dano à cutícula. Essa é a conclusão de pesquisadores brasileiros que mediram o pH de 123 shampoos e publicaram o estudo no International Journal of Trichology ([Gavazzoni Dias e colaboradores, 2014](https://pmc.ncbi.nlm.nih.gov/articles/PMC4158629/)).\n\n## O que é pH, em poucas palavras\n\nO pH mede se algo é ácido ou alcalino, numa escala de 0 a 14. Abaixo de 7 é ácido; acima, alcalino. Segundo o estudo, o pH do couro cabeludo é 5,5, e a haste do fio tem pH em torno de 3,67.\n\n## O que o estudo encontrou\n\n- **Os 123 shampoos tinham pH entre 3,5 e 9,0.** Ou seja, há de tudo no mercado.\n- **Entre os produtos populares analisados, 34,37% tinham pH igual ou menor que 5,5.**\n- **Entre os profissionais, de uso em salão, 75% estavam nessa faixa.**\n- **Todos os shampoos infantis tinham pH acima de 5,5.** Os autores explicam que o pH 7,0 dos infantis está ligado ao conceito de \"não arde os olhos\".\n- **O pH não aparece no rótulo.** O consumidor não tem como saber o valor na hora da compra.\n\nUma ressalva do próprio estudo: não existe um valor padronizado de pH para shampoo, e o corte de 5,5 é a recomendação dos autores. As medições foram feitas com fita indicadora, com margem de erro de 0,5.\n\n## Por que o pH alto aumenta o frizz\n\nO fio tem carga elétrica na superfície. Shampoos alcalinos aumentam a carga negativa, e cargas iguais se repelem: os fios ficam \"arrepiados\". Além disso, o atrito entre os fios aumenta, e o atrito repetido desgasta a cutícula. Por isso os autores concluem que é realidade, e não mito, que shampoos de pH mais baixo causam menos frizz.\n\nUma revisão sobre shampoos publicada no Indian Journal of Dermatology acrescenta que pH acima de 5,5 pode irritar o couro cabeludo ([D'Souza e Rathi, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/)).\n\n## O condicionador ajuda\n\nO condicionador reduz a eletricidade estática e o atrito entre os fios, o que compensa parte do efeito do shampoo. Explicamos em [condicionador: para que serve](/blog/condicionador-para-que-serve/).\n\n## Química e pH\n\nColoração, descoloração e progressiva são químicas bem mais fortes que um shampoo. Por isso o intervalo entre elas e o cuidado no pós-química importam. Veja [progressiva e coloração: intervalo e teste de mecha](/blog/progressiva-e-coloracao-intervalo-e-teste-de-mecha/) e [máscara cicatrizante pós-química](/blog/mascara-cicatrizante-pos-quimica-para-que-serve/).\n\n## Como escolher na prática\n\n1. **Como o rótulo não informa o pH**, pergunte ao fabricante ou ao seu cabeleireiro.\n2. **Observe o fio depois da lavagem.** Frizz e embaraço logo após lavar podem indicar shampoo agressivo para o seu cabelo.\n3. **Use condicionador em toda lavagem.**\n4. **Shampoo anticaspa e infantil têm outra finalidade.** O estudo encontrou pH acima de 5,5 em 80,77% dos anticaspa. Use quando for indicado.\n",
+  "perguntas": [
+    {
+      "pergunta": "Qual o pH ideal do shampoo?",
+      "resposta": "Não há um valor padronizado. Os autores do estudo publicado no International Journal of Trichology recomendam que o shampoo não passe de pH 5,5, que é o pH do couro cabeludo."
+    },
+    {
+      "pergunta": "Como saber o pH do meu shampoo?",
+      "resposta": "O pH não costuma aparecer no rótulo, como o próprio estudo observou. O caminho é perguntar ao fabricante ou ao seu cabeleireiro."
+    },
+    {
+      "pergunta": "Shampoo com pH alto faz mal?",
+      "resposta": "Pode aumentar o frizz e o atrito entre os fios, segundo o estudo, e pH acima de 5,5 pode irritar o couro cabeludo, segundo outra revisão. O condicionador ajuda a reduzir esses efeitos."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "The Shampoo pH can Affect the Hair: Myth or Reality? (Gavazzoni Dias e colaboradores)",
+      "veiculo": "International Journal of Trichology, v. 6, n. 3",
+      "data": "2014",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4158629/"
+    },
+    {
+      "titulo": "Shampoo and Conditioners: What a Dermatologist Should Know? (D'Souza e Rathi)",
+      "veiculo": "Indian Journal of Dermatology, v. 60, n. 3",
+      "data": "2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/"
+    }
+  ],
+  "origem": "lote-agendado",
+  "pauta": "p032"
+}

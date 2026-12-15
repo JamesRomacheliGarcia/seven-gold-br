@@ -71,7 +71,7 @@ test("detector de cópia acha trecho igual ao da fonte", () => {
 // ── fluxo completo, em cópia do site ──
 function copiaDoSite() {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "blog-sg-"));
-  for (const item of ["index.html", "conteudo", "automacao/lib", "automacao/testes", "automacao/config.json", "automacao/gerar-site.mjs", "automacao/novo-artigo.mjs"])
+  for (const item of ["index.html", "conteudo", "automacao/lib", "automacao/testes", "automacao/config.json", "automacao/gerar-site.mjs", "automacao/novo-artigo.mjs", "automacao/publicar-do-dia.mjs"])
     fs.cpSync(path.join(RAIZ, item), path.join(tmp, item), { recursive: true });
   return tmp;
 }
@@ -84,13 +84,13 @@ test("fluxo simulado: corrige, publica, atualiza fila, registro e sitemap", () =
   assert.equal(r.status, 0, r.stdout + r.stderr);
   assert.match(r.stdout, /revisão da tentativa 1: [1-9]/); // erro proposital na 1ª tentativa
   assert.match(r.stdout, /revisão da tentativa 2: 0/);
-  assert.ok(fs.existsSync(path.join(tmp, "blog/pontas-duplas-o-que-resolve/index.html")));
-  const html = fs.readFileSync(path.join(tmp, "blog/pontas-duplas-o-que-resolve/index.html"), "utf8");
+  assert.ok(fs.existsSync(path.join(tmp, "blog/reparador-de-pontas-como-usar/index.html")));
+  const html = fs.readFileSync(path.join(tmp, "blog/reparador-de-pontas-como-usar/index.html"), "utf8");
   assert.match(html, /"@type":"BlogPosting"/);
-  assert.match(html, /<link rel="canonical" href="https:\/\/www.sevengoldbr.com\/blog\/pontas-duplas-o-que-resolve\/">/);
-  assert.match(fs.readFileSync(path.join(tmp, "sitemap.xml"), "utf8"), /pontas-duplas-o-que-resolve/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/www.sevengoldbr.com\/blog\/reparador-de-pontas-como-usar\/">/);
+  assert.match(fs.readFileSync(path.join(tmp, "sitemap.xml"), "utf8"), /reparador-de-pontas-como-usar/);
   const fila = JSON.parse(fs.readFileSync(path.join(tmp, "conteudo/blog/pautas.json"), "utf8"));
-  assert.equal(fila.pautas.find((p) => p.slug === "pontas-duplas-o-que-resolve")?.status, "publicada");
+  assert.equal(fila.pautas.find((p) => p.slug === "reparador-de-pontas-como-usar")?.status, "publicada");
   const reg = fs.readFileSync(path.join(tmp, "conteudo/blog/registro.jsonl"), "utf8").trim().split("\n").map(JSON.parse);
   assert.equal(reg.at(-1).resultado, "publicado");
 
@@ -109,7 +109,7 @@ test("pausa: variável BLOG_PAUSADO e arquivo PAUSADO impedem a publicação", (
   fs.writeFileSync(path.join(tmp, "conteudo/blog/PAUSADO"), "");
   const r2 = rodar(tmp, ["--simular", "--sem-rede"]);
   assert.match(r2.stdout, /PAUSADA/);
-  assert.ok(!fs.existsSync(path.join(tmp, "blog/pontas-duplas-o-que-resolve")));
+  assert.ok(!fs.existsSync(path.join(tmp, "blog/reparador-de-pontas-como-usar")));
   fs.rmSync(tmp, { recursive: true, force: true });
 });
 
@@ -121,4 +121,63 @@ test("falha sem chave da API: sai com erro, registra a falha e não vaza segredo
   const reg = fs.readFileSync(path.join(tmp, "conteudo/blog/registro.jsonl"), "utf8").trim().split("\n").map(JSON.parse);
   assert.equal(reg.at(-1).resultado, "falha");
   fs.rmSync(tmp, { recursive: true, force: true });
+});
+
+// ── publicação agendada (sem API) ──
+const publicarDia = (tmp, args, env = {}) =>
+  spawnSync(process.execPath, [path.join(tmp, "automacao/publicar-do-dia.mjs"), ...args], { cwd: tmp, encoding: "utf8", env: { ...process.env, BLOG_PAUSADO: "", ...env } });
+
+function artigoFuturo(tmp, data) {
+  const a = { ...exemplo(), publicado: data, atualizado: data, origem: "teste" };
+  fs.writeFileSync(path.join(tmp, "conteudo/blog/artigos", `${a.slug}.json`), JSON.stringify(a, null, 2));
+  return a.slug;
+}
+
+test("agendamento: artigo com data futura só entra no site no dia marcado", () => {
+  const tmp = copiaDoSite();
+  const slug = artigoFuturo(tmp, "2099-01-01");
+  const antes = publicarDia(tmp, ["--hoje=2098-12-31"]);
+  assert.equal(antes.status, 0, antes.stdout + antes.stderr);
+  assert.ok(!fs.existsSync(path.join(tmp, `blog/${slug}/index.html`)), "não pode aparecer antes do dia");
+  assert.doesNotMatch(fs.readFileSync(path.join(tmp, "sitemap.xml"), "utf8"), new RegExp(slug));
+  assert.doesNotMatch(fs.readFileSync(path.join(tmp, "blog/feed.xml"), "utf8"), new RegExp(slug));
+  assert.doesNotMatch(fs.readFileSync(path.join(tmp, "index.html"), "utf8"), new RegExp(slug));
+
+  const dia = publicarDia(tmp, ["--hoje=2099-01-01"]);
+  assert.equal(dia.status, 0, dia.stdout + dia.stderr);
+  assert.match(dia.stdout, new RegExp(`publicados agora: .*${slug}`));
+  assert.ok(fs.existsSync(path.join(tmp, `blog/${slug}/index.html`)));
+  assert.match(fs.readFileSync(path.join(tmp, "sitemap.xml"), "utf8"), new RegExp(slug));
+  const reg = fs.readFileSync(path.join(tmp, "conteudo/blog/registro.jsonl"), "utf8").trim().split("\n").map(JSON.parse);
+  assert.equal(reg.at(-1).modo, "agendado");
+  assert.ok(reg.at(-1).slugs.includes(slug));
+
+  const deNovo = publicarDia(tmp, ["--hoje=2099-01-01"]);
+  assert.match(deNovo.stdout, /nenhum artigo novo para hoje/);
+  fs.rmSync(tmp, { recursive: true, force: true });
+});
+
+test("agendamento: a pausa também vale para a publicação diária", () => {
+  const tmp = copiaDoSite();
+  const slug = artigoFuturo(tmp, "2099-01-01");
+  const r = publicarDia(tmp, ["--hoje=2099-01-01"], { BLOG_PAUSADO: "sim" });
+  assert.equal(r.status, 0);
+  assert.match(r.stdout, /PAUSADA/);
+  assert.ok(!fs.existsSync(path.join(tmp, `blog/${slug}/index.html`)));
+  fs.rmSync(tmp, { recursive: true, force: true });
+});
+
+test("agendamento: artigo não pode linkar para outro que ainda não saiu", () => {
+  const futuro = { ...exemplo(), slug: "artigo-do-futuro", titulo: "Um artigo que só sai no futuro distante do blog", publicado: "2099-01-01", descricao: "x".repeat(120) };
+  const hoje = { ...exemplo(), publicado: "2026-12-15" };
+  hoje.corpo += "\nVeja também [o artigo do futuro](/blog/artigo-do-futuro/).\n";
+  const { erros } = validarArtigo(hoje, { site, catalogo, artigos: [...artigos, futuro, hoje] });
+  assert.ok(erros.some((e) => /só sai em 2099-01-01/.test(e)), erros.join("\n"));
+});
+
+test("lote agendado: cada artigo só linka para artigos publicados até a data dele", () => {
+  for (const a of artigos) {
+    const { erros } = validarArtigo(a, { site, catalogo, artigos });
+    assert.ok(!erros.some((e) => /só sai em/.test(e)), `${a.slug}: ${erros.join("; ")}`);
+  }
 });

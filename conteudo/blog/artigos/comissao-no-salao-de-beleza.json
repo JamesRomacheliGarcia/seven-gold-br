@@ -1,0 +1,56 @@
+{
+  "slug": "comissao-no-salao-de-beleza",
+  "publicado": "2027-01-04",
+  "atualizado": "2027-01-04",
+  "hora": "07:00",
+  "titulo": "Como calcular a comissão da equipe no salão de beleza",
+  "tituloSeo": "Como calcular a comissão no salão de beleza",
+  "descricao": "Como calcular a comissão no salão: o que entra na conta, a margem de cada serviço e como chegar a um percentual que pague a equipe e feche as contas.",
+  "resumo": "Comissão boa é a que paga bem a equipe sem deixar o salão no prejuízo. Veja como usar o custo de cada serviço e a margem de contribuição para decidir.",
+  "categoria": "para-saloes",
+  "capa": "salao",
+  "palavraChave": "como calcular comissão salão",
+  "tags": [
+    "comissão",
+    "gestão do salão",
+    "margem"
+  ],
+  "publico": "salao",
+  "produtos": [],
+  "corpo": "Para calcular a comissão no salão, comece pelo custo de cada serviço: produto usado, taxa do cartão, perdas e a parte dos custos fixos. O que sobra do preço depois desses custos é a margem, e é dela que sai a comissão e o lucro. Definir o percentual sem fazer essa conta é o caminho mais comum para um salão cheio que não dá dinheiro.\n\n## Qual o percentual mais comum\n\nUm artigo publicado na Comunidade Sebrae, do Sebrae/PR, diz que o percentual de comissão geralmente varia entre 30% e 50%, dependendo do tipo de serviço ([Comunidade Sebrae](https://sebraepr.com.br/comunidade/artigo/como-calcular-a-comissao-correta-no-salao-de-beleza)). É uma referência de mercado, e não uma regra: o percentual certo para o seu salão depende dos seus custos.\n\nO mesmo texto orienta incluir na conta os materiais usados e os custos fixos, que devem ser rateados entre todos os serviços realizados.\n\n## Margem de contribuição: a conta que decide\n\nOutro artigo da Comunidade Sebrae define margem de contribuição como a diferença entre o faturamento e os custos variáveis, e recomenda calcular a margem de cada serviço, considerando o custo dos insumos, o valor pago ao profissional, um percentual do cartão e um percentual de perdas ([Comunidade Sebrae](https://sebraepr.com.br/comunidade/artigo/a-importancia-de-entendermos-a-margem-de-cada-servico-que-prestamos)).\n\nExemplo hipotético, só para mostrar a conta:\n\n- Preço do serviço: R$ 200.\n- Produto usado: R$ 20.\n- Taxa do cartão: 3%, ou R$ 6.\n- Perdas: 2%, ou R$ 4.\n- Comissão de 40%: R$ 80.\n- Margem de contribuição: 200 − 20 − 6 − 4 − 80 = **R$ 90**.\n\nEsses R$ 90 precisam pagar a parte do serviço nos custos fixos, como aluguel, energia e recepção, e ainda deixar lucro. Se a margem não cobre, o percentual ou o preço precisam mudar. O cálculo do custo de produto por aplicação está em [quanto custa cada aplicação de progressiva no salão](/blog/custo-por-aplicacao-de-progressiva-no-salao/).\n\n## Comissão sobre o bruto ou sobre o líquido?\n\nOs dois modelos existem. Pagar sobre o valor bruto é mais simples para a equipe entender. Pagar sobre o valor líquido, descontando produto e taxa do cartão, protege a margem em serviços com produto caro, como progressiva e coloração. O importante é deixar a regra escrita e igual para todos.\n\n## Comissão diferente por tipo de serviço\n\nServiços com muito produto, como química, costumam ter margem menor que corte e escova. Por isso muitos salões usam percentuais diferentes por tipo de serviço. A conta da margem mostra onde cada percentual cabe.\n\n## Parceria ou contrato de trabalho\n\nSe o salão trabalha no modelo de parceria, a Lei nº 13.352/2016 exige que o contrato traga o percentual retido pelo salão em cada serviço e as condições e a periodicidade do pagamento por tipo de serviço ([Lei 13.352/2016](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm)). Explicamos a lei em [Lei do Salão Parceiro](/blog/lei-do-salao-parceiro/).\n\n## Passo a passo\n\n1. Liste os serviços e o preço de cada um.\n2. Calcule o custo de produto de cada serviço.\n3. Some as taxas variáveis: cartão e perdas.\n4. Simule percentuais de comissão e veja a margem que sobra.\n5. Confira se a soma das margens do mês cobre os custos fixos e deixa lucro.\n6. Escreva a regra e revise a cada mudança de preço ou de fornecedor.\n\nRevender produtos também melhora a margem do salão. Veja [revenda de produtos no salão](/blog/revenda-de-produtos-no-salao-home-care/).\n\n> Este conteúdo é informativo. Para questões trabalhistas e tributárias, consulte um contador.\n",
+  "perguntas": [
+    {
+      "pergunta": "Qual a porcentagem de comissão de cabeleireiro?",
+      "resposta": "Um artigo da Comunidade Sebrae (Sebrae/PR) cita que o percentual geralmente varia entre 30% e 50%, conforme o tipo de serviço. O percentual certo depende dos custos de cada salão."
+    },
+    {
+      "pergunta": "A comissão deve ser sobre o valor bruto ou líquido?",
+      "resposta": "Os dois modelos existem. Sobre o líquido, descontando produto e taxa do cartão, protege a margem em serviços com produto caro. O essencial é ter a regra escrita e igual para todos."
+    },
+    {
+      "pergunta": "O que é margem de contribuição?",
+      "resposta": "É o que sobra do faturamento depois dos custos variáveis, como produto, comissão, taxa do cartão e perdas. É dessa margem que saem os custos fixos e o lucro."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Como calcular a comissão correta no salão de beleza",
+      "veiculo": "Comunidade Sebrae (Sebrae/PR)",
+      "url": "https://sebraepr.com.br/comunidade/artigo/como-calcular-a-comissao-correta-no-salao-de-beleza"
+    },
+    {
+      "titulo": "A importância de entendermos a margem de cada serviço que prestamos",
+      "veiculo": "Comunidade Sebrae (Sebrae/PR)",
+      "data": "21 set. 2020",
+      "url": "https://sebraepr.com.br/comunidade/artigo/a-importancia-de-entendermos-a-margem-de-cada-servico-que-prestamos"
+    },
+    {
+      "titulo": "Lei nº 13.352, de 27 de outubro de 2016 (Lei do Salão Parceiro)",
+      "veiculo": "Presidência da República (Planalto)",
+      "data": "2016",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm"
+    }
+  ],
+  "origem": "lote-agendado",
+  "pauta": "p039"
+}

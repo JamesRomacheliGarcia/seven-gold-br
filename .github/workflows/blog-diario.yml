@@ -1,7 +1,11 @@
-# Publica 1 artigo por dia no blog (https://www.sevengoldbr.com/blog/).
-# PAUSAR: Settings > Secrets and variables > Actions > Variables > BLOG_PAUSADO = sim  (apague ou troque para "nao" para voltar)
-# CHAVE: Settings > Secrets and variables > Actions > Secrets > ANTHROPIC_API_KEY  (nunca no código)
-# FALHAS: abre/comenta uma issue com o rótulo "blog-automacao" e guarda o log da execução (aba Actions > execução > Artifacts).
+# Blog diário (https://www.sevengoldbr.com/blog/), SEM custo:
+# todo dia às 07:00 (Brasília) coloca no ar o artigo agendado para a data e atualiza sitemap, feed e home.
+# Os artigos ficam prontos em conteudo/blog/artigos/*.json, com "publicado" no futuro.
+#
+# PAUSAR: Settings > Secrets and variables > Actions > Variables > BLOG_PAUSADO = sim  (apague para voltar)
+# FILA ACABANDO: quando restarem 7 artigos ou menos, abre uma issue "Fila do blog acabando".
+# FALHAS: abre/comenta a issue "Automação do blog falhou" (rótulo blog-automacao) e guarda o log (Artifacts).
+# OPCIONAL (pago): modo "gerar-com-ia" escreve um artigo novo pela API da Anthropic; exige o segredo ANTHROPIC_API_KEY.
 name: Blog diário
 
 on:
@@ -10,10 +14,10 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "publicar = gera e publica de verdade | simular = testa o fluxo inteiro sem API e sem publicar"
+        description: "publicar = coloca no ar os agendados até hoje | simular = mostra o que mudaria, sem publicar | gerar-com-ia = artigo novo pela API (pago)"
         type: choice
-        options: [publicar, simular]
-        default: simular
+        options: [publicar, simular, gerar-com-ia]
+        default: publicar
 
 concurrency:
   group: blog-diario
@@ -25,73 +29,92 @@ permissions:
   issues: write
 
 jobs:
-  artigo:
+  blog:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
       MODO: ${{ github.event_name == 'schedule' && 'publicar' || inputs.modo }}
+      BLOG_PAUSADO: ${{ vars.BLOG_PAUSADO }}
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-          cache-dependency-path: automacao/package-lock.json
-
-      - name: Instalar dependências
-        working-directory: automacao
-        run: npm ci --no-audit --no-fund
 
       - name: Testes
         working-directory: automacao
         run: node --test testes/*.test.mjs
 
-      - name: Gerar artigo
-        id: gerar
+      - name: Publicar agendados do dia
+        id: dia
+        if: env.MODO != 'gerar-com-ia'
+        run: node automacao/publicar-do-dia.mjs
+
+      - name: Gerar artigo com IA (opcional, pago)
+        id: ia
+        if: env.MODO == 'gerar-com-ia'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          BLOG_PAUSADO: ${{ vars.BLOG_PAUSADO }}
         run: |
-          if [ "$MODO" = "simular" ]; then
-            node automacao/novo-artigo.mjs --simular --forcar
-          else
-            node automacao/novo-artigo.mjs
-          fi
+          cd automacao && npm ci --no-audit --no-fund && cd ..
+          node automacao/novo-artigo.mjs
 
       - name: Mostrar o que mudou (simulação, nada é publicado)
         if: env.MODO == 'simular'
         run: git status --short && git diff --stat
 
-      - name: Publicar (commit e push)
-        if: env.MODO == 'publicar' && steps.gerar.outputs.resultado == 'publicado'
+      - name: Commit e push
+        id: push
+        if: env.MODO != 'simular' && (steps.dia.outputs.resultado == 'publicado' || steps.ia.outputs.resultado == 'publicado')
         env:
-          TITULO: ${{ steps.gerar.outputs.titulo }}
+          NOVOS: ${{ steps.dia.outputs.novos }}${{ steps.ia.outputs.slug }}
         run: |
           git config user.name "Blog Seven Gold (automação)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add blog conteudo sitemap.xml robots.txt index.html 404.html
-          git commit -m "blog: $TITULO"
+          git commit -m "blog: publica $NOVOS"
           git push
+          echo "url=https://www.sevengoldbr.com/blog/$(echo $NOVOS | awk '{print $1}')/" >> "$GITHUB_OUTPUT"
 
-      - name: Atualizar o site (GitHub Pages)
-        if: env.MODO == 'publicar' && steps.gerar.outputs.resultado == 'publicado'
+      - name: Atualizar o site (GitHub Pages) e conferir no ar
+        if: steps.push.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
-          SLUG: ${{ steps.gerar.outputs.slug }}
+          URL: ${{ steps.push.outputs.url }}
         run: |
           gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null || echo "aviso: não consegui pedir o build; o push já costuma disparar"
-          url="https://www.sevengoldbr.com/blog/$SLUG/"
           for i in $(seq 1 40); do
-            code=$(curl -s -o /dev/null -w '%{http_code}' "$url")
-            if [ "$code" = "200" ]; then echo "no ar: $url"; exit 0; fi
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$URL")
+            if [ "$code" = "200" ]; then echo "no ar: $URL"; exit 0; fi
             sleep 15
           done
-          echo "::error::O artigo foi enviado, mas $url não respondeu 200 em 10 minutos."
+          echo "::error::Publicado no repositório, mas $URL não respondeu 200 em 10 minutos."
           exit 1
 
+      - name: Avisar que a fila está acabando
+        if: success() && env.MODO == 'publicar' && steps.dia.outputs.fila_baixa == 'sim'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESTAM: ${{ steps.dia.outputs.agendados }}
+          ULTIMO: ${{ steps.dia.outputs.ultimo }}
+        run: |
+          gh label create blog-fila --color C89C50 --description "Fila de artigos agendados do blog" --force >/dev/null
+          if [ -z "$(gh issue list --label blog-fila --state open --json number -q '.[0].number')" ]; then
+            gh issue create --label blog-fila --title "Fila do blog acabando: $RESTAM artigo(s) agendado(s)" --body "Restam $RESTAM artigo(s) agendado(s)${ULTIMO:+; o último sai em $ULTIMO}. Peça um novo lote de artigos ao Claude para o blog não parar. Esta issue fecha sozinha quando a fila voltar a ter mais de 7 artigos."
+          fi
+
+      - name: Fechar aviso de fila (fila reabastecida)
+        if: success() && env.MODO != 'simular' && steps.dia.outputs.fila_baixa == 'nao'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --label blog-fila --state open --json number -q '.[].number'); do
+            gh issue close "$n" --comment "Fila reabastecida: ${{ steps.dia.outputs.agendados }} artigos agendados."
+          done
+
       - name: Guardar registro de falha
-        if: failure() && env.MODO == 'publicar'
+        if: failure() && env.MODO != 'simular'
         run: |
           git config user.name "Blog Seven Gold (automação)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -111,12 +134,12 @@ jobs:
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
-          ERRO: ${{ steps.gerar.outputs.erro }}
+          ERRO: ${{ steps.dia.outputs.erro }}${{ steps.ia.outputs.erro }}
         run: |
           gh label create blog-automacao --color B60205 --description "Falhas da automação do blog" --force >/dev/null
           run="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           {
-            echo "A automação do blog falhou em $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M') ($MODO)."
+            echo "A automação do blog falhou em $(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M') (modo $MODO)."
             echo
             echo "**Erro:** ${ERRO:-veja o log}"
             echo
@@ -137,10 +160,10 @@ jobs:
           fi
 
       - name: Fechar aviso de falha (voltou a funcionar)
-        if: success() && env.MODO == 'publicar' && steps.gerar.outputs.resultado == 'publicado'
+        if: success() && env.MODO != 'simular'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           for n in $(gh issue list --label blog-automacao --state open --json number -q '.[].number'); do
-            gh issue close "$n" --comment "Resolvido: a automação publicou ${{ steps.gerar.outputs.slug }} com sucesso."
+            gh issue close "$n" --comment "Resolvido: a execução ${{ github.run_id }} terminou sem erro."
           done

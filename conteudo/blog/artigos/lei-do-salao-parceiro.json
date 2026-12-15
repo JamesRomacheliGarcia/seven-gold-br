@@ -1,0 +1,49 @@
+{
+  "slug": "lei-do-salao-parceiro",
+  "publicado": "2027-01-03",
+  "atualizado": "2027-01-03",
+  "hora": "07:00",
+  "titulo": "Lei do Salão Parceiro: o que é e como funciona a parceria",
+  "tituloSeo": "Lei do Salão Parceiro: o que é e como funciona",
+  "descricao": "Lei do Salão Parceiro (Lei 13.352/2016): quem pode ser profissional-parceiro, o que o contrato deve ter, como fica o pagamento e quando há vínculo.",
+  "resumo": "A Lei 13.352/2016 criou a parceria entre salão e profissional, sem vínculo de emprego quando o contrato segue a lei. Veja as regras principais.",
+  "categoria": "para-saloes",
+  "capa": "salao",
+  "palavraChave": "lei salão parceiro",
+  "tags": [
+    "salão parceiro",
+    "legislação",
+    "gestão do salão"
+  ],
+  "publico": "salao",
+  "produtos": [],
+  "corpo": "A Lei do Salão Parceiro, a Lei nº 13.352/2016, permite que salões de beleza façam contratos de parceria com cabeleireiros, barbeiros, esteticistas, manicures, pedicures, depiladores e maquiadores. Com contrato escrito e homologado, a parceria não gera vínculo de emprego. O salão passa a se chamar salão-parceiro, e o profissional, profissional-parceiro ([Lei 13.352/2016](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm)).\n\nEste artigo resume o texto da lei. Para aplicar no seu salão, converse com um contador ou advogado.\n\n## Como funciona o pagamento\n\nO salão-parceiro centraliza os pagamentos e recebimentos dos serviços. Ele retém a sua cota-parte, o percentual fixado no contrato, e repassa o restante ao profissional-parceiro. O salão também retém e recolhe os tributos e contribuições devidos pelo profissional sobre a cota-parte dele.\n\nUm ponto importante: segundo a lei, a cota-parte do profissional não entra no cálculo da receita bruta do salão-parceiro.\n\n## O que o contrato precisa ter\n\nO contrato deve ser escrito e homologado pelo sindicato da categoria. Na falta do sindicato, a homologação é feita pelo órgão local competente do Ministério do Trabalho e Emprego, perante duas testemunhas. A lei lista cláusulas obrigatórias:\n\n1. O percentual que o salão retém de cada serviço.\n2. A obrigação do salão de reter e recolher os tributos e contribuições do profissional.\n3. As condições e a periodicidade do pagamento, por tipo de serviço.\n4. Os direitos do profissional quanto ao uso de bens materiais necessários ao trabalho e ao acesso ao salão.\n5. A possibilidade de rescisão unilateral, com aviso prévio de, no mínimo, trinta dias.\n6. As responsabilidades de cada parte com a manutenção e a higiene de materiais e equipamentos.\n7. A obrigação do profissional de manter sua inscrição regular perante as autoridades fazendárias.\n\n## O profissional como empresa\n\nA lei diz que os profissionais-parceiros podem ser qualificados, perante as autoridades fazendárias, como pequenos empresários, microempresários ou microempreendedores individuais (MEI). As regras e o limite de faturamento do MEI ficam no portal oficial do Governo Federal.\n\n## Quando a parceria vira vínculo de emprego\n\nPela lei, haverá vínculo de emprego quando não existir contrato de parceria formalizado como a lei descreve, ou quando o profissional desempenhar funções diferentes das descritas no contrato. Ou seja, o contrato precisa refletir o que acontece no dia a dia.\n\n## O que cabe ao salão\n\nA lei também diz que cabem ao salão-parceiro a preservação e a manutenção das condições adequadas de trabalho do profissional-parceiro, especialmente quanto aos equipamentos e às instalações, incluindo as normas de segurança e saúde.\n\n## Parceria e custos do salão\n\nCom parceria ou com equipe contratada, o salão precisa conhecer o custo de cada serviço para definir percentuais que fechem a conta. Veja [quanto custa cada aplicação de progressiva no salão](/blog/custo-por-aplicacao-de-progressiva-no-salao/) e [revenda de produtos no salão](/blog/revenda-de-produtos-no-salao-home-care/), que ajuda a aumentar a receita.\n\n> Este conteúdo é informativo e não substitui orientação jurídica ou contábil.\n",
+  "perguntas": [
+    {
+      "pergunta": "O que é a Lei do Salão Parceiro?",
+      "resposta": "É a Lei nº 13.352/2016, que permite contratos de parceria entre salões e profissionais da beleza. Com contrato escrito e homologado, a parceria não gera vínculo de emprego."
+    },
+    {
+      "pergunta": "Quais profissionais podem ser parceiros?",
+      "resposta": "A lei cita cabeleireiro, barbeiro, esteticista, manicure, pedicure, depilador e maquiador."
+    },
+    {
+      "pergunta": "O contrato de parceria precisa ser homologado?",
+      "resposta": "Sim. A lei pede contrato escrito, homologado pelo sindicato da categoria ou, na falta dele, pelo órgão local competente do Ministério do Trabalho e Emprego, perante duas testemunhas."
+    },
+    {
+      "pergunta": "O valor repassado ao profissional entra no faturamento do salão?",
+      "resposta": "Segundo a lei, a cota-parte destinada ao profissional-parceiro não é considerada no cálculo da receita bruta do salão-parceiro. Confirme a aplicação no seu caso com um contador."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Lei nº 13.352, de 27 de outubro de 2016 (Lei do Salão Parceiro)",
+      "veiculo": "Presidência da República (Planalto)",
+      "data": "2016",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13352.htm"
+    }
+  ],
+  "origem": "lote-agendado",
+  "pauta": "p041"
+}

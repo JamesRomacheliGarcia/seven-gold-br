@@ -1,0 +1,56 @@
+{
+  "slug": "de-quanto-em-quanto-tempo-lavar-o-cabelo",
+  "publicado": "2026-12-17",
+  "atualizado": "2026-12-17",
+  "hora": "07:00",
+  "titulo": "Com que frequência lavar o cabelo: o que levar em conta",
+  "descricao": "De quanto em quanto tempo lavar o cabelo? Depende da oleosidade do couro cabeludo e do tipo de fio. Veja o que dizem dermatologistas e como ajustar.",
+  "resumo": "Não existe uma regra única: quem tem couro cabeludo oleoso pode lavar todo dia, e cabelo seco ou cacheado aguenta mais tempo. Entenda como decidir.",
+  "categoria": "tratamentos",
+  "capa": "cliente",
+  "palavraChave": "de quanto em quanto tempo lavar o cabelo",
+  "tags": [
+    "lavagem",
+    "oleosidade",
+    "couro cabeludo"
+  ],
+  "publico": "casa",
+  "produtos": [
+    "shampoo-condicionador"
+  ],
+  "corpo": "A frequência certa para lavar o cabelo depende de quanto óleo o seu couro cabeludo produz. Essa é a orientação da Academia Americana de Dermatologia (AAD): quem tem cabelo liso e couro cabeludo oleoso pode lavar todos os dias, enquanto cabelo seco ou cacheado pode ser lavado com bem menos frequência ([AAD, Tips for healthy hair](https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips)).\n\n## O que define a frequência\n\n**Oleosidade do couro cabeludo.** É o principal fator. Se a raiz fica oleosa em um dia, lavar todo dia é razoável.\n\n**Tipo de fio.** No cabelo liso, a oleosidade desce pelo fio com facilidade e o cabelo parece sujo mais cedo. No cabelo cacheado e crespo, ela desce menos, e o comprimento tende a ser mais seco. Para cabelo seco ou cacheado, a AAD fala em lavar pelo menos uma vez a cada 2 a 3 semanas, conforme a necessidade.\n\n**Rotina.** Exercício, calor e uso de muitos produtos de finalização pedem lavagens mais frequentes.\n\n**Sinais do couro cabeludo.** Segundo a AAD, um dos motivos comuns para ver descamação é lavar pouco o cabelo.\n\n## Lavar todo dia faz mal?\n\nNão necessariamente. Uma revisão sobre shampoos e condicionadores publicada no Indian Journal of Dermatology diz que não há limite máximo de frequência de lavagem, desde que se use condicionador regularmente ([D'Souza e Rathi, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/)). O que resseca é a lavagem sem condicionador e o shampoo esfregado no comprimento.\n\nO jeito de lavar importa tanto quanto a frequência. Veja o passo a passo em [como lavar o cabelo do jeito certo](/blog/como-lavar-o-cabelo-corretamente/).\n\n## E depois da progressiva?\n\nDepois de uma progressiva, a frequência e os produtos seguem a orientação do profissional e da ficha do produto. As progressivas da Seven Gold, por exemplo, pedem a lavagem no mesmo dia da aplicação. Os cuidados das semanas seguintes estão em [cuidados depois da progressiva](/blog/cuidados-depois-da-progressiva/).\n\n## Como encontrar a sua frequência\n\n1. **Observe a raiz.** Em quantos dias ela fica oleosa ou com coceira?\n2. **Lave quando precisar**, e não por calendário fixo.\n3. **Use condicionador em toda lavagem.**\n4. **Ajuste com a estação.** No calor e com academia, lavagens mais frequentes; no frio, talvez menos.\n5. **Se houver coceira, descamação forte ou feridas**, procure um dermatologista: pode ser uma condição do couro cabeludo que pede tratamento.\n\n## Um shampoo suave ajuda quem lava muito\n\nQuem lava com frequência se beneficia de um shampoo que limpe sem agredir. O shampoo do kit Seven Gold tem bases neutras e proteína do leite, e o condicionador do kit fica de 2 a 3 minutos no cabelo. Para tirar dúvidas, [fale com a gente pelo WhatsApp](/#duvidas).\n",
+  "perguntas": [
+    {
+      "pergunta": "Lavar o cabelo todo dia faz cair?",
+      "resposta": "Lavar não faz o cabelo cair. Os fios que saem no banho já estavam se soltando, e é normal perder de 50 a 100 fios por dia, segundo a Academia Americana de Dermatologia. Se a queda parecer muito maior, procure um dermatologista."
+    },
+    {
+      "pergunta": "Cabelo cacheado pode ficar muitos dias sem lavar?",
+      "resposta": "Pode ficar mais tempo que o liso, porque a oleosidade desce menos pelo fio. A Academia Americana de Dermatologia fala em lavar pelo menos uma vez a cada 2 a 3 semanas, conforme a necessidade."
+    },
+    {
+      "pergunta": "Quem treina todo dia precisa lavar o cabelo todo dia?",
+      "resposta": "Se o suor deixa a raiz oleosa ou com coceira, lavar depois do treino é razoável. O que define a frequência é como o couro cabeludo fica. Lavando mais vezes, use shampoo suave e condicionador em toda lavagem."
+    },
+    {
+      "pergunta": "Couro cabeludo descamando é falta de lavagem?",
+      "resposta": "Pode ser. A Academia Americana de Dermatologia cita a lavagem insuficiente entre os motivos comuns de descamação. Se não melhorar ajustando a rotina, procure um dermatologista."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Tips for healthy hair",
+      "veiculo": "American Academy of Dermatology (AAD)",
+      "data": "atualizado em 12 ago. 2024",
+      "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips"
+    },
+    {
+      "titulo": "Shampoo and Conditioners: What a Dermatologist Should Know? (D'Souza e Rathi)",
+      "veiculo": "Indian Journal of Dermatology, v. 60, n. 3",
+      "data": "2015",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/"
+    }
+  ],
+  "origem": "lote-agendado",
+  "pauta": "p007"
+}

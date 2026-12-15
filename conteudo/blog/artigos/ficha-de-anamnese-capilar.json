@@ -1,0 +1,60 @@
+{
+  "slug": "ficha-de-anamnese-capilar",
+  "publicado": "2027-01-12",
+  "atualizado": "2027-01-12",
+  "hora": "07:00",
+  "titulo": "Ficha de anamnese capilar: o que perguntar antes da química",
+  "tituloSeo": "Ficha de anamnese capilar: o que perguntar",
+  "descricao": "Ficha de anamnese capilar: as perguntas que todo salão deve fazer antes de progressiva e coloração, o teste de mecha e como guardar os dados da cliente.",
+  "resumo": "Antes de qualquer química, algumas perguntas evitam reação, quebra e resultado ruim. Veja o que incluir na ficha de anamnese e como guardar essas informações.",
+  "categoria": "para-saloes",
+  "capa": "salao",
+  "palavraChave": "ficha de anamnese capilar",
+  "tags": [
+    "anamnese",
+    "segurança",
+    "gestão do salão"
+  ],
+  "publico": "salao",
+  "produtos": [],
+  "corpo": "Uma ficha de anamnese capilar reúne as perguntas que o profissional faz antes de uma química: histórico de procedimentos, alergias, condição do couro cabeludo, gestação e amamentação, além do resultado do teste de mecha. Ela protege a cliente, orienta a escolha do produto e registra o que foi feito para os próximos atendimentos.\n\n## Por que fazer antes de toda química\n\nA Anvisa orienta, para produtos alisantes, não aplicar em couro cabeludo irritado ou lesionado, não aplicar em quem já teve reação alérgica a esse tipo de produto, fazer teste em uma pequena mecha e usar luvas ([Anvisa](https://www.gov.br/anvisa/pt-br/comunicacao/campanhas/estetica/produtos-alisantes-e-ondulantes-para-cabelo)). A anamnese é o jeito organizado de checar cada um desses pontos.\n\n## Perguntas essenciais\n\n**Histórico químico**\n\n- Quais químicas fez nos últimos meses (progressiva, coloração, descoloração, luzes, relaxamento)?\n- Quando foi a última e com qual produto?\n- Já teve quebra ou queda depois de alguma química?\n\n**Saúde e alergias**\n\n- Já teve reação a tintura, alisante ou outro cosmético?\n- Tem alguma alergia conhecida?\n- Está grávida ou amamentando? As fichas das progressivas e do B-Toox da Seven Gold não recomendam esses produtos para gestantes, lactantes e crianças.\n\n**Couro cabeludo**\n\n- Há feridas, irritação, coceira forte ou descamação? Se houver, não aplique.\n\n**Rotina em casa**\n\n- Quantas vezes lava o cabelo, usa secador ou prancha, frequenta piscina ou praia?\n\n## Teste de mecha e sinais de alergia\n\nRegistre o teste na ficha. A Academia Americana de Dermatologia (AAD) orienta testar a coloração antes do uso e lista os sinais de reação alérgica: erupção ou vermelhidão, inchaço, queimação ou coceira. Se aparecerem, a orientação é não aplicar e procurar um dermatologista ([AAD](https://www.aad.org/public/everyday-care/hair-scalp-care/hair/coloring-perming-tips)). Explicamos o teste em [progressiva e coloração: intervalo e teste de mecha](/blog/progressiva-e-coloracao-intervalo-e-teste-de-mecha/).\n\n## Intervalo entre químicas\n\nAnote as datas. As progressivas Seven Gold pedem 15 dias sem coloração antes e depois, e intervalo mínimo de 60 dias entre aplicações. Veja [retoque de raiz da progressiva](/blog/retoque-de-raiz-da-progressiva/).\n\n## O que registrar depois do atendimento\n\n- Data, procedimento e produto usado, com lote.\n- Tempo de pausa e observações sobre o fio.\n- Orientações dadas para casa.\n- Data sugerida de retorno.\n\n## Como guardar os dados\n\nA ficha tem dados pessoais da cliente, inclusive de saúde. A LGPD define dado pessoal como informação relacionada a pessoa identificada ou identificável e trata o consentimento como manifestação livre, informada e inequívoca ([LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)). Na prática:\n\n1. Explique para que a ficha serve.\n2. Peça só o necessário para o atendimento.\n3. Guarde em local de acesso restrito, físico ou digital.\n4. Não compartilhe com terceiros.\n\nPara o uso de fotos da cliente, veja [foto de antes e depois no salão](/blog/foto-antes-e-depois-no-salao-autorizacao/).\n\n> Este conteúdo é informativo e não substitui orientação jurídica.\n",
+  "perguntas": [
+    {
+      "pergunta": "O que é anamnese capilar?",
+      "resposta": "É a entrevista feita antes de um procedimento químico, com perguntas sobre histórico de química, alergias, saúde e couro cabeludo. Ela orienta a escolha do produto e evita reações e quebra."
+    },
+    {
+      "pergunta": "Posso fazer progressiva em gestante?",
+      "resposta": "As fichas das progressivas Seven Gold não recomendam o procedimento para gestantes, lactantes e crianças. Em caso de dúvida, a cliente deve conversar com o médico dela."
+    },
+    {
+      "pergunta": "Quais sinais de alergia observar no teste?",
+      "resposta": "A Academia Americana de Dermatologia cita erupção ou vermelhidão, inchaço, queimação ou coceira. Se aparecerem, não aplique o produto e oriente a cliente a procurar um dermatologista."
+    },
+    {
+      "pergunta": "Preciso guardar a ficha da cliente?",
+      "resposta": "É recomendável, para registrar o que foi feito e planejar os próximos atendimentos. Como tem dados pessoais, guarde em local de acesso restrito e use só para o atendimento."
+    }
+  ],
+  "fontes": [
+    {
+      "titulo": "Produtos alisantes e ondulantes para cabelo",
+      "veiculo": "Anvisa (campanha Estética com segurança)",
+      "data": "modificado em 27 abr. 2026",
+      "url": "https://www.gov.br/anvisa/pt-br/comunicacao/campanhas/estetica/produtos-alisantes-e-ondulantes-para-cabelo"
+    },
+    {
+      "titulo": "Coloring and perming tips for healthier-looking hair",
+      "veiculo": "American Academy of Dermatology (AAD)",
+      "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/coloring-perming-tips"
+    },
+    {
+      "titulo": "Lei Geral de Proteção de Dados, Lei nº 13.709, de 14 de agosto de 2018",
+      "veiculo": "Presidência da República (Planalto)",
+      "data": "2018",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+  ],
+  "origem": "lote-agendado",
+  "pauta": "p035"
+}

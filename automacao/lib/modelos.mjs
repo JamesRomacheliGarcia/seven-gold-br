@@ -24,7 +24,7 @@ function cabecaHtml(site, { titulo, descricao, url, imagem, tipo = "website", ex
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script>document.documentElement.classList.add("js")</script>
+  <script>document.documentElement.classList.add("js");if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("calmo")</script>
   <title>${escapar(titulo)}</title>
   <meta name="description" content="${escapar(descricao)}">
   <meta name="robots" content="${robots}">
@@ -39,15 +39,15 @@ function cabecaHtml(site, { titulo, descricao, url, imagem, tipo = "website", ex
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#0B0B0B">
+  <meta name="theme-color" content="#0A0908">
   <link rel="alternate" type="application/rss+xml" title="${escapar(site.blogNome)}" href="${site.dominio}/blog/feed.xml">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/gloock-latin.woff2" crossorigin>
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/public-sans-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/cormorant-latin.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fontes/manrope-latin.woff2" crossorigin>
 ${extra}  <link rel="stylesheet" href="/estilo.css">
   <link rel="stylesheet" href="/blog/blog.css">
 ${pixel(site.metaPixel)}
@@ -61,7 +61,7 @@ function topo(site, ativo = "blog") {
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo">
   <a href="/" class="marca" aria-label="Seven Gold BR, página inicial">
-    <img src="/assets/letreiro.webp" alt="Seven Gold" class="marca-logo" width="203" height="26">
+    <img src="/assets/logo-completo-360.webp" alt="Seven Gold" class="marca-logo" width="360" height="309">
   </a>
   <nav class="menu" id="menu" aria-label="Principal">
     <a href="/#produtos">Produtos</a>
@@ -81,8 +81,8 @@ function rodape(site) {
     .join("\n        ");
   return `<footer class="rodape">
   <div class="contem">
-    <img src="/assets/logo.webp" alt="Seven Gold" class="rodape-logo" width="240" height="240" loading="lazy">
-    <p class="rodape-slogan">Sofisticação e inovação, <span class="tom">fio a fio.</span></p>
+    <img src="/assets/logo-completo.webp" alt="Seven Gold" class="rodape-logo" width="960" height="823" loading="lazy">
+    <p class="rodape-slogan">Seu cabelo não é <em>figurante.</em></p>
     <div class="rodape-grade">
       <div>
         <p class="rodape-titulo">Sede</p>
@@ -427,10 +427,11 @@ ${rodape(site)}`;
 export function blocoHome(site, artigos) {
   const ultimos = artigos.slice(0, 3);
   if (!ultimos.length) return "";
-  return `<section id="blog" class="secao" data-secao="blog" aria-labelledby="home-blog-titulo">
+  return `<section id="blog" class="secao" data-secao="blog" data-cena="Bastidores em texto" aria-labelledby="home-blog-titulo">
     <div class="contem">
       <div class="home-blog-cabeca" data-revelar>
-        <h2 id="home-blog-titulo">Do blog Seven Gold</h2>
+        <p class="credito">Cena 07 · Bastidores em texto</p>
+        <h2 id="home-blog-titulo">Do blog <em>Seven Gold.</em></h2>
         <p>Respostas sobre progressiva, tratamentos e rotina de salão, com fonte.</p>
         <a href="/blog/" class="link">Ver todos os artigos</a>
       </div>

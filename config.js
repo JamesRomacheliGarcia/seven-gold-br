@@ -20,4 +20,11 @@ window.SITE = {
     desktop: "assets/frames/desktop/f_{n}.webp",
     mobile: "assets/frames/mobile/f_{n}.webp",
   },
+
+  // Cena 04 · Close (vídeo do fio com a gota de óleo, 8 s a 12 quadros/s)
+  close: {
+    total: 96,
+    desktop: "assets/close/desktop/f_{n}.webp",
+    mobile: "assets/close/mobile/f_{n}.webp",
+  },
 };

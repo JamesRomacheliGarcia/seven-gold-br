@@ -8,7 +8,7 @@
     "gerar-site": "node gerar-site.mjs",
     "novo-artigo": "node novo-artigo.mjs",
     "simular": "node novo-artigo.mjs --simular --forcar",
-    "testar": "node --test testes/"
+    "test": "node --test testes/*.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.21.0"

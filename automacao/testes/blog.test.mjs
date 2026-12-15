@@ -1,4 +1,4 @@
-// Testes da automação do blog. Rodar: cd automacao && npm test   (ou node --test testes/)
+// Testes da automação do blog. Rodar: cd automacao && npm test   (ou node --test testes/*.test.mjs)
 // O fluxo completo roda numa CÓPIA do site em pasta temporária: nada do site real é alterado.
 import { test } from "node:test";
 import assert from "node:assert/strict";

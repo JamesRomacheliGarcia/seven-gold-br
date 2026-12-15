@@ -45,7 +45,7 @@ jobs:
 
       - name: Testes
         working-directory: automacao
-        run: node --test testes/
+        run: node --test testes/*.test.mjs
 
       - name: Gerar artigo
         id: gerar

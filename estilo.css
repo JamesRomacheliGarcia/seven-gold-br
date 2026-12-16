@@ -307,6 +307,8 @@ html:not(.js) .rolo, .calmo .rolo { display: none; }
   background: #050403 url(assets/elenco/palco-cartao.webp) center / cover no-repeat;
   overflow: hidden;
 }
+/* o pedestal só baixa quando o elenco se aproxima (não pesa na abertura) */
+.js .elenco:not(.perto) .produto-cena { background-image: none; }
 /* holofote: acende quando o produto chega ao centro */
 .produto-cena::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;

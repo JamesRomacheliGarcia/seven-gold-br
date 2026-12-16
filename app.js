@@ -3,6 +3,8 @@
   const raiz = document.documentElement;
   const reduzir = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const celular = matchMedia("(max-width: 760px)").matches;
+  // quadros verticais da abertura: só para celular em pé (deitado usa os quadros 16:9)
+  const celularEmPe = matchMedia("(max-width: 760px) and (orientation: portrait)").matches;
   const limitar = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 
   /* ══ Filme de quadros: a rolagem escolhe o quadro ═══════════════════════
@@ -10,7 +12,8 @@
      inteiro cedo; até lá aparece o pôster. O laço só roda enquanto o filme anda. */
   function filme(canvas, cfg, opcoes = {}) {
     const total = cfg.total;
-    const padrao = celular && cfg.mobile ? cfg.mobile : cfg.desktop;
+    const usarCelular = opcoes.quadrosEmPe ? celularEmPe : celular;
+    const padrao = usarCelular && cfg.mobile ? cfg.mobile : cfg.desktop;
     const src = (i) => padrao.replace("{n}", String(i + 1).padStart(4, "0"));
     const quadros = new Array(total);
     let ctx, alvo = 0, atual = 0, desenhado = -1, rodando = false, iniciado = false;
@@ -139,11 +142,22 @@
     addEventListener("scroll", pedir, { passive: true });
   }
 
+  /* Elenco: o pedestal dos cartões só é baixado quando a cena está perto */
+  const elencoSecao = document.querySelector(".elenco");
+  if (elencoSecao) {
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((es) => {
+        if (es.some((e) => e.isIntersecting)) { elencoSecao.classList.add("perto"); io.disconnect(); }
+      }, { rootMargin: "150% 0px" });
+      io.observe(elencoSecao);
+    } else elencoSecao.classList.add("perto");
+  }
+
   /* ── CENA 01 · Abertura: filme do salão + faixas pretas que fecham ──── */
   const cine = document.querySelector(".cine");
   if (cine && !reduzir) {
     const canvas = cine.querySelector(".cine-canvas");
-    const f = S.frames && S.frames.total && canvas ? filme(canvas, S.frames) : null;
+    const f = S.frames && S.frames.total && canvas ? filme(canvas, S.frames, { quadrosEmPe: true }) : null;
     const textos = momentos(cine);
     acoes.set(cine, (p) => {
       // começa em letterbox (9%), abre um pouco no meio e, no fim, fecha como cortina (50%)

@@ -288,7 +288,7 @@ html:not(.js) .rolo, .calmo .rolo { display: none; }
 .elenco-intro h2 { max-width: 14ch; }
 .elenco-intro p { max-width: 46ch; }
 .elenco-trilho { position: relative; }
-.elenco-palco { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: center; }
+.elenco-palco { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: center; padding-top: 84px; }
 .elenco-faixa {
   --card: min(380px, 74vw);
   list-style: none; margin: 0; padding: 0 calc(50vw - var(--card) / 2);
@@ -303,7 +303,7 @@ html:not(.js) .rolo, .calmo .rolo { display: none; }
   transition: opacity 300ms linear;
 }
 .produto-cena {
-  position: relative; aspect-ratio: 3 / 4; max-height: 52svh; margin-inline: auto; width: 100%;
+  position: relative; aspect-ratio: 3 / 4; max-height: min(50svh, calc(100svh - 470px)); min-height: 240px; margin-inline: auto; width: 100%;
   background: #050403 url(assets/elenco/palco-cartao.webp) center / cover no-repeat;
   overflow: hidden;
 }
@@ -316,10 +316,16 @@ html:not(.js) .rolo, .calmo .rolo { display: none; }
 .produto-foto {
   position: absolute; left: 50%; bottom: 28%; height: var(--h, 56%); width: auto; max-width: 78%; object-fit: contain;
   transform: translate(-50%, calc((1 - var(--foco)) * 16px));
-  filter: brightness(calc(.55 + var(--foco) * .45)) drop-shadow(0 18px 24px rgb(0 0 0 / .7));
-  -webkit-mask-image: linear-gradient(to top, transparent 0, #000 7%);
-          mask-image: linear-gradient(to top, transparent 0, #000 7%);
+  z-index: 2;
+  filter: brightness(calc(.55 + var(--foco) * .45)) drop-shadow(0 14px 18px rgb(0 0 0 / .6));
 }
+/* sombra de contato: o produto pousa no tampo do pedestal */
+.produto-cena::before {
+  content: ""; position: absolute; left: 50%; bottom: calc(28% - 10px); width: 52%; height: 22px; z-index: 1;
+  translate: -50% 0; border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(0 0 0 / .8), rgb(0 0 0 / .35) 60%, transparent);
+}
+.produto-cena::after { z-index: 3; }
 .produto-texto { display: flex; flex-direction: column; }
 .produto-texto .credito { margin-bottom: var(--e3); }
 .produto h3 { font-size: clamp(26px, 2.1vw, 34px); margin-bottom: var(--e2); }
@@ -521,7 +527,8 @@ main > section.secao, .rodape { content-visibility: auto; contain-intrinsic-size
   .creditos { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .creditos dt, .creditos dd { text-align: center; }
   .creditos dd { margin-bottom: var(--e3); }
-  .produto-cena { max-height: 44svh; }
+  .produto-cena { max-height: min(42svh, calc(100svh - 420px)); }
+  .elenco-palco { padding-top: 68px; }
   .produto p { font-size: 15px; }
 }
 
